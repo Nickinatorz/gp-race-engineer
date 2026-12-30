@@ -1,0 +1,11 @@
+GP Race Engineer uses these parts:
+
+Speech recognition model: Parakeet TDT, NVIDIA, CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/), converted to
+  int8 ONNX for sherpa-onnx. GP makes an adapted copy of one part on your PC to limit the languages. See data/spraak/model/README.md
+Voice: Kokoro, Apache License 2.0. See data/spraak/stem/LICENSE
+sherpa-onnx, Apache License 2.0 (https://github.com/k2-fsa/sherpa-onnx). See data/spraak/lib/sherpa_onnx-2.0.4.dist-info/licenses
+  It contains espeak-ng, GNU GPL version 3 or later. Source code: https://github.com/espeak-ng/espeak-ng
+  and the version used by sherpa-onnx: https://github.com/csukuangfj/espeak-ng
+WebView2 SDK, Microsoft, BSD-style license. See lib/LICENSE.txt and lib/NOTICE.txt
+ONNX Runtime, MIT (https://github.com/microsoft/onnxruntime)
+Python, PSF License. See python/LICENSE.txt
