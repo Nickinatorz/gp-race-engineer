@@ -1,7 +1,7 @@
 <p align="center"><img src="docs/images/hero.png" alt="You drive. GP does the rest. Your own race engineer for Le Mans Ultimate."></p>
 
-<p align="center"><a href="https://github.com/Nickinatorz/gp-race-engineer/releases/latest/download/GP-Setup.exe"><b>⬇ Download GP 0.9.1 beta for Windows</b></a><br>
-<sub>about 1 GB · Windows 10 or 11, 64-bit · free during the beta</sub></p>
+<p align="center"><a href="https://github.com/Nickinatorz/gp-race-engineer/releases/latest/download/GP-Setup.exe"><img src="docs/images/download-en.png" alt="Download GP for Windows" width="400"></a><br>
+<sub>GP 0.9.1 beta · about 1 GB · 64-bit</sub></p>
 
 <p align="center"><a href="README.nl.md">Nederlands</a> · <a href="#install">Install</a> · <a href="#he-coaches-you-through-every-corner">Coaching</a> · <a href="#he-sets-up-your-car">Setup</a> · <a href="#he-runs-your-pit-stop-and-your-strategy">Pit stops</a> · <a href="#just-talk-to-him">Talk to GP</a> · <a href="https://www.paypal.com/donate/?hosted_button_id=BPNRKXN9J9W6U">Donate</a></p>
 
@@ -269,7 +269,7 @@ Something else? [Tell us what happened](https://github.com/Nickinatorz/gp-race-e
 
 ## Support GP
 
-GP is a hobby project. If it makes you faster, a donation is very welcome: **[Donate with PayPal](https://www.paypal.com/donate/?hosted_button_id=BPNRKXN9J9W6U)**
+GP is a hobby project and it is free. If it makes you faster, a donation is very welcome: **[Donate with PayPal](https://www.paypal.com/donate/?hosted_button_id=BPNRKXN9J9W6U)**
 
 ## About
 
