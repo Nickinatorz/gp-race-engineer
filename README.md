@@ -47,7 +47,7 @@ certutil -hashfile GP-Setup.exe SHA256
 The result should be:
 
 ```
-beb00c79599a6bdd3905f9f43aef234319369d177e75f7d85111d013bb289cbb
+995000e30cf68c2695664a33c32069a8d760a2f71d3c8f3b3b166fbcf02fdd49
 ```
 
 </details>
