@@ -65,6 +65,29 @@ Want to drive without the racing line? GP builds it up like a real coach:
 - **A week plan.** Choose your race and GP takes you there step by step: the track, your weak corners, the exam, race pace and fuel.
 - **Rain.** Never driven here in the wet? He estimates how much earlier to brake, and measures it as soon as you have a wet lap.
 
+## A new track or car: GP needs an example lap first
+
+GP learns from real laps. If he does not know a track yet, there are **no braking points, beeps, corner tips, racing line or map** at first. That can happen on a track that no GP driver has driven yet, or with a new class of car on a track you already know.
+
+**One full, valid lap is enough to start.** It can come from:
+
+- **You.** Your own first valid lap.
+- **Someone in your session.** GP follows the other cars while you are on the server. As soon as a driver in your class finishes a valid lap, he can use it.
+- **Your replays.** GP reads the laps of the drivers you raced against.
+- **Other GP drivers.** If you clicked *Join*, GP fetches their fast laps by himself.
+
+**After that he always aims for the fastest.** When someone in your session is faster, that lap becomes part of your example, and your braking points move along after your lap. GP saves those laps on your PC, so the next time you drive there, he can help you from the first corner.
+
+**Track and car belong together.** GP prefers laps in your own car. If nobody was faster in it yet, he uses the fastest cars from the same class, because they brake at almost the same place. A Hypercar lap is never the example for a GT3.
+
+| What is known | What you get |
+| --- | --- |
+| Nothing for this track and class | Help starts after the first valid lap, from you or someone in your session |
+| Laps from other cars in your class | Help right away, and more exact once there are fast laps in your car |
+| Fast laps in your own car | Full help right away |
+
+> **Tip:** on a new track, join a busy practice session. The more fast drivers there are, the better your example.
+
 ## He sets up your car
 
 ```mermaid
@@ -239,6 +262,12 @@ a36fce57bdbf525222c0c99544ce692c6715555c0090a26f26ff968ed562582d
 <summary>I hear nothing</summary>
 
 Check the speaker icon at the top of GP and your sound settings under Options › Sound.
+</details>
+
+<details>
+<summary>I get no braking points or tips on this track</summary>
+
+GP probably has no example lap for this track and class yet. Drive one valid lap, or wait until someone in your session does. See [A new track or car](#a-new-track-or-car-gp-needs-an-example-lap-first).
 </details>
 
 <details>

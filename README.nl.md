@@ -67,6 +67,29 @@ Wil je zonder racelijn rijden? GP bouwt het op als een echte coach:
 - **Een weekplan.** Kies je race en GP brengt je er stap voor stap heen: de baan, je zwakke bochten, het examen, racetempo en benzine.
 - **Regen.** Nog nooit in de regen gereden op deze baan? Dan schat hij hoeveel eerder je moet remmen, en meet hij het zodra je een natte ronde hebt.
 
+## Nieuwe baan of auto: GP heeft eerst een voorbeeldronde nodig
+
+GP leert van echte rondes. Kent hij een baan nog niet, dan krijg je eerst nog **geen rempunten, piepjes, bochttips, racelijn of kaart**. Dat kan op een baan waar nog geen enkele GP-rijder heeft gereden, of met een nieuwe klasse auto op een baan die je al kent.
+
+**Eén hele, geldige ronde is genoeg om te beginnen.** Die kan komen van:
+
+- **Jou.** Je eigen eerste geldige ronde.
+- **Iemand in je sessie.** GP volgt de andere auto's zolang jij op de server bent. Rijdt iemand in jouw klasse een geldige ronde, dan kan hij die gebruiken.
+- **Je replays.** GP leest de rondes van de rijders tegen wie je hebt geracet.
+- **Andere GP-rijders.** Heb je op *Meedoen* geklikt, dan haalt GP hun snelle rondes vanzelf op.
+
+**Daarna richt hij zich altijd op de snelste.** Is iemand in je sessie sneller, dan wordt die ronde deel van je voorbeeld en schuiven je rempunten na je ronde mee. GP bewaart die rondes op je pc. Rijd je er later weer, dan helpt hij je vanaf de eerste bocht.
+
+**Baan en auto horen bij elkaar.** GP gebruikt het liefst rondes met jouw auto. Was daar nog niemand sneller mee, dan neemt hij de snelste auto's uit dezelfde klasse, want die remmen bijna op dezelfde plek. Een ronde van een Hypercar is nooit het voorbeeld voor een GT3.
+
+| Wat er bekend is | Wat je krijgt |
+| --- | --- |
+| Niets voor deze baan en klasse | De hulp begint na de eerste geldige ronde, van jou of van iemand in je sessie |
+| Rondes van andere auto's uit je klasse | Meteen hulp, en preciezer zodra er snelle rondes met jouw auto zijn |
+| Snelle rondes met jouw auto | Meteen alle hulp |
+
+> **Tip:** ga op een nieuwe baan naar een drukke training. Hoe meer snelle rijders er zijn, hoe beter je voorbeeld.
+
 ## Hij stelt je auto af
 
 ```mermaid
@@ -222,6 +245,7 @@ Tijdens het installeren heb je ongeveer 3 GB vrije ruimte nodig. Je hoeft verder
 ## Vragen en problemen
 
 - **Ik hoor niets.** Kijk naar het luidsprekertje bovenin GP en naar Opties › Geluid.
+- **Ik krijg geen rempunten of tips op deze baan.** Waarschijnlijk heeft GP nog geen voorbeeldronde voor deze baan en klasse. Rijd één geldige ronde, of wacht tot iemand in je sessie dat doet. Lees ook [Nieuwe baan of auto](#nieuwe-baan-of-auto-gp-heeft-eerst-een-voorbeeldronde-nodig).
 - **De overlay verschijnt niet.** Zet het spel op Borderless en de overlay aan bij Opties › Overlay.
 - **GP verandert mijn setup niet.** Dat doet hij alleen in training en kwalificatie, in de garage, en niet bij een vaste setup. Hij heeft minstens drie rondes met hetzelfde probleem nodig.
 - **CrewChief erbij?** Sluit het tijdens het rijden, anders praten er twee tegelijk. Staat het op je pc, dan kan GP de stemmen daaruit gebruiken. Ze zitten niet bij GP.
