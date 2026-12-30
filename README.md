@@ -1,28 +1,202 @@
-<p align="center"><img src="docs/images/logo.svg" alt="GP Race Engineer" width="360"></p>
-
-<p align="center"><b>Your own race engineer for Le Mans Ultimate.</b><br>
-He talks to you, listens to you, and shows you exactly where your lap time is.</p>
+<p align="center"><img src="docs/images/hero.png" alt="You drive. GP does the rest. Your own race engineer for Le Mans Ultimate."></p>
 
 <p align="center"><a href="https://github.com/Nickinatorz/gp-race-engineer/releases/download/v0.9.0-beta/GP-Setup.exe"><b>⬇ Download GP 0.9.0 beta for Windows</b></a><br>
 <sub>about 1 GB · Windows 10 or 11, 64-bit · free during the beta</sub></p>
 
-<p align="center"><a href="README.nl.md">Nederlands</a> · <a href="#install">Install</a> · <a href="#what-you-can-ask">What you can ask</a> · <a href="#questions-and-problems">Help</a> · <a href="https://www.paypal.com/donate/?hosted_button_id=BPNRKXN9J9W6U">Donate</a></p>
+<p align="center"><a href="README.nl.md">Nederlands</a> · <a href="#install">Install</a> · <a href="#he-coaches-you-through-every-corner">Coaching</a> · <a href="#he-sets-up-your-car">Setup</a> · <a href="#he-runs-your-pit-stop-and-your-strategy">Pit stops</a> · <a href="#just-talk-to-him">Talk to GP</a> · <a href="https://www.paypal.com/donate/?hosted_button_id=BPNRKXN9J9W6U">Donate</a></p>
+
+A real driver does not work out his own fuel, guess at his own setup or wonder where he loses time. He has an engineer for that. **Now you have one too.**
+
+GP watches everything your car does, compares it with fast laps and tells you out loud what matters, while you drive. He does not wait for you to ask. **And he learns: from the track, from your car, and most of all from you.**
 
 > [!NOTE]
-> **GP is a beta.** Things can still go wrong or change. Found something? Open an [issue](https://github.com/Nickinatorz/gp-race-engineer/issues).
+> **GP is a beta.** Things can still go wrong or change. Found something? [Tell us here](https://github.com/Nickinatorz/gp-race-engineer/issues/new/choose).
 
-![The start screen: a map of the track with the corners where you lose the most time](docs/images/start.png)
+## What GP does by himself
 
-## In short
-
-| | |
+| What happens | What GP does |
 | --- | --- |
-| 🎯 **Brake at the right spot** | A countdown and beeps for every braking point, taken from a fast reference lap. The better you know a corner, the less help you get. |
-| 🗣️ **Talk to your engineer** | Say "GP" or press a button on your wheel and ask your question. He answers out loud. |
-| 📈 **See where your time is** | Every corner compared with a faster lap, with one clear tip. |
-| 👻 **Race a ghost in 3D** | Watch your own lap back next to the reference, with brake, throttle and steering. |
-| ⛽ **Fuel and pit stops** | He works out your fuel and Virtual Energy and fills in the pit menu. |
-| 🔧 **Setup help** | Tell him what the car does. He tells you what to change, and by how many clicks. |
+| 🔧 Your car has the same problem lap after lap | Calls you in, **changes the setup** in the garage, and checks after three laps whether it really helped. If not, he puts it back. |
+| 🛞 You are making a pit stop | **Fills in the pit menu:** fuel, energy, tyres and repairs. He keeps updating it until you stand in your box. |
+| ⏱️ Are new tyres worth it? | Measures the wear of every wheel and what it costs per lap. New tyres only go on when they gain more time than they take, or when they have to. |
+| 💥 You have damage in a race | Measures what it costs you per lap and does the maths: **repair, or keep driving.** |
+| ⛽ Saving fuel would skip a stop | Works out if it is faster, then tells you in every corner when to lift. |
+| 🎯 You overshoot a corner | **Moves your braking point** for the next lap, and moves it back when you get it right. |
+| 🎓 You know a corner by heart | Takes the beeps away there in practice, so you really drive it yourself. |
+| ⚔️ You are stuck behind someone | Finds the corner where you get closest, and tells you where to attack. |
+| 🚫 Your lap is invalid | Tells you where you left the track and on which side, and warns you there on the next laps. |
+
+You can switch off each of these. You always have the last word.
+
+## He coaches you through every corner
+
+![One corner with GP: the gear, the countdown, the brake tone, turning in, the apex, and what GP learns for the next lap](docs/images/corner.png)
+
+This is the heart of GP. Not a list of tips after your session, but help **at the exact spot where you need it**, on every lap.
+
+**Your example is a lap that can really be driven.** GP takes the best pieces of the fastest laps he knows and joins them only where the cars drive the same line at the same speed. He gets those laps from your own replays, so you learn from the drivers you race against.
+
+**And then he adapts to you.** After every corner he looks at your brake, throttle, steering, line and grip:
+
+- **Your own braking points.** Too fast into the corner? The point comes forward. Going well? It moves back towards the fast lap, step by step. Cold tyres and a slipstream count too.
+- **The right gear.** Only when another gear is proven faster than the one you use now.
+- **Your line.** "Lesmo 1: get 1 metre closer to the apex." Only when you do it nearly every lap and it costs time.
+- **Your hands and feet.** Where you turn in, how calmly you steer, how hard you brake, and whether you lift where you do not have to.
+- **Your car.** With ABS or without: in an LMP or Hypercar the tone tells you how far to come off the brake, so your wheels do not lock.
+
+GP even knows the difference between **a worn tyre, a bad setup and your driving style**, and gives you the answer that fits.
+
+<p align="center"><img src="docs/images/braking.png" alt="How fast drivers bleed off the brake, in GT3 and in LMP2" width="780"></p>
+
+## He teaches you a track, and then steps back
+
+![The training screen](docs/images/training.png)
+
+Want to drive without the racing line? GP builds it up like a real coach:
+
+1. **The shape.** Like a co-driver: "straight, then chicane, right, left".
+2. **The braking points.** Where you brake, and what you can see there.
+3. **The tips.** Only then does he tell you what can be faster.
+4. **Without help.** Drive a corner well often enough and first the countdown disappears, then the beep. Make mistakes again, and the help comes back.
+
+- **One corner at a time.** GP picks the corner where you gain the most and stays on it until you get it right three times in a row.
+- **Training against the clock.** Say "start a 20 minute training": a warm-up lap, your weakest corners, and a final lap with a score.
+- **The exam lap.** One lap without any help, then a mark for every corner.
+- **A week plan.** Choose your race and GP takes you there step by step: the track, your weak corners, the exam, race pace and fuel.
+- **Rain.** Never driven here in the wet? He estimates how much earlier to brake, and measures it as soon as you have a wet lap.
+
+## He sets up your car
+
+```mermaid
+flowchart LR
+    A[You drive] --> B[GP measures<br>every corner]
+    B --> C{Same problem in<br>3 of 4 laps?}
+    C -- no --> A
+    C -- yes --> D["Box, box"]
+    D --> E[GP changes<br>one setting]
+    E --> F[You drive<br>3 laps]
+    F --> G{Better?}
+    G -- yes --> H[Keep it]
+    G -- no --> I[Put it back]
+```
+
+GP feels understeer, oversteer, locking wheels, wheelspin and too little top speed in your data. In practice and qualifying he calls you in, makes **one change** in the garage of the game, and lets you drive. Then he is honest about it: did it make you faster or not?
+
+> **GP:** "Box, box. You keep getting understeer in fast corners. Go back to the garage and I'll set a softer front anti-roll bar, by 1 click."
+
+Do you feel something yourself? Just say it: **"the rear steps out in turn 4"**. He checks it in your data and tells you whether it is the car, the tyres or your driving. If it is the car, he says what to change and by how many clicks.
+
+- He sets the right **fuel ratio**, so that your fuel and Virtual Energy run out at the same moment.
+- Say "set the fuel for qualifying" in practice, and it is ready when you get there.
+- Fixed setup? Then he only advises what you can change while driving, such as brake bias and traction control.
+
+<table>
+<tr>
+<td width="50%"><img src="docs/images/setup.png" alt="Setup engineer"><br><b>Setup.</b> Click what you feel and see what helps.</td>
+<td width="50%"><img src="docs/images/fuel.png" alt="Fuel calculator"><br><b>Fuel.</b> What to take at the start, from your own laps.</td>
+</tr>
+</table>
+
+## He runs your pit stop and your strategy
+
+You say **"box in two laps"**. GP does the rest:
+
+1. He reminds you at the start of the right lap and requests the stop.
+2. He fills in fuel, energy, tyres and repairs in the pit menu.
+3. He counts you down to your box: "box in 3, 2, 1".
+4. He tells you when you can go, and whether the track is clear.
+
+Want something else? Say "no new tyres", "only fronts", "add twenty litres" or "don't repair". Your wish always wins.
+
+**Damage: repair or stay out?** After a hit GP measures your sector times. He compares what the damage costs until the finish with the whole stop:
+
+> **GP:** "The damage costs 1.2 seconds a lap. Pit for repairs, that gains 14 seconds by the end."
+>
+> **GP:** "The damage costs 0.4 seconds a lap. Stay out, repairs cost 20 seconds more than they gain."
+
+**Strategy, worked out again every lap:** flat out, saving a stop, or an extra stop for fresh tyres. With your own pace, fuel and wear, and with what your rivals do. If saving is faster, he starts lift and coast with you and adjusts it every lap.
+
+**Running low or a puncture?** He calls you in before you have to ask.
+
+## He is with you all race long
+
+![The live screen: gap to the reference, the next braking point, the map, and the chat with GP](docs/images/live.png)
+
+- **Before the start:** a short briefing with your grid position, fuel, chance of rain and what to look out for.
+- **First lap:** earlier braking points, because it is busy and your tyres are cold.
+- **Next to you:** car left, car right, clear.
+- **Around you:** gaps, rivals who pit, faster classes, yellow flags with the sector, and how far away a stopped car is.
+- **Attack and defend:** where you can pass, and where you have to protect your line.
+- **Qualifying:** whether your tyres are ready, how many fast laps still fit, and per sector whether you are improving.
+- **Your car:** tyres and brakes too hot, oil and water, and whether it is clear after a spin.
+- **Your head:** lap times suddenly all over the place? He tells you to take a breath.
+
+Too much talk? Choose little, normal or a lot. Or just say "be quiet".
+
+## Just talk to him
+
+Say **"GP"** or press a button on your wheel. He understands English and Dutch, answers out loud in English, and remembers what you were talking about.
+
+| You say | GP |
+| --- | --- |
+| "Where am I losing time?" | names your weakest corners and what to do there |
+| "How was my line in the last corner?" | looks at that one corner |
+| "Where is P1 faster than me?" | gives the sectors and corners |
+| "Am I going to catch him?" | works it out from both your lap times |
+| "What is the best strategy?" | compares the options |
+| "Which tyres should I use?" | looks at the track, the forecast and your wear |
+| "I hit the wall" | checks the damage and tells you what to do |
+| "Would you change anything on the setup?" | makes a proposal, or says it is fine |
+
+Does he not understand you? Say it in other words, and **he learns your words too**.
+
+## After your session
+
+### Race your own ghost
+
+<p align="center"><img src="docs/images/ghost.webp" alt="Moving 3D review: your car in blue and the ghost in orange, with brake, throttle and steering"></p>
+
+Your lap in 3D next to the fastest lap GP knows, your own best, or the theoretical fastest. You see when the ghost brakes, steers and goes back on the throttle. Look around, zoom in, or watch it in slow motion.
+
+### Know what to practise next
+
+![The report with the three corners to practise next time](docs/images/report.png)
+
+After every session you get a report: what got better, where your time is and what to practise next. After a race also where you won and lost places, and what your stops cost.
+
+<details>
+<summary><b>More pictures</b></summary>
+
+**Start:** the corners where your time is, on the map
+
+![Start screen](docs/images/start.png)
+
+**Every lap, corner by corner**
+
+![Laps](docs/images/laps.png)
+
+**The overlay**
+
+![Overlay settings](docs/images/overlay.png)
+
+</details>
+
+## On top of the game
+
+GP can show separate boxes over the game: braking point, map, pedals, steering and more. In practice he also draws **a racing line in the style of the game** that follows the reference lap, changes colour with your speed, and fades in the corners you know.
+
+Set the game to **Borderless** for this. It does not work in Fullscreen or VR, but everything GP says does.
+
+## Faster together
+
+Click *Join* if you like, and pick a name. You get a **leaderboard**, and fast laps of other GP drivers become your example. The more people drive with GP, the better he gets for everyone.
+
+## What stays with you
+
+- GP never drives. You steer, brake and accelerate.
+- You decide when you pit. He prepares it and does the maths.
+- To let him press **Pit Request** for you, give it a keyboard key in the controls of the game.
+- He measures instead of guessing. If he does not have enough laps yet, he says so.
 
 ## Install
 
@@ -52,71 +226,11 @@ The result should be:
 
 </details>
 
-## While you drive
-
-![The live screen: gap to the reference, the next braking point, the map, and the chat with GP](docs/images/live.png)
-
-- **Braking points:** a countdown, a beep, and tips on how to release the brake.
-- **Spotter:** car left, car right, clear. Silent in qualifying.
-- **Race engineer:** positions, gaps, flags, penalties, damage, tyres, weather and strategy.
-- **You decide how much he talks:** little, normal or a lot. Say "be quiet" and he is.
-
-You can close the window. GP keeps running next to the clock.
-
-### On top of the game
-
-GP can show separate boxes over the game, and draw a racing line that follows the reference lap. Set the game to **Borderless** for this. It does not work in Fullscreen or VR.
-
-<img src="docs/images/overlay.png" alt="Overlay settings" width="720">
-
-## After your session
-
-### Watch your lap next to a ghost
-
-![3D review: your car in blue, the ghost in orange, with brake, throttle and steering for both](docs/images/review.png)
-
-Compare with the fastest lap GP knows, with your own best, or with the theoretical fastest: the best corners put together.
-
-### Every lap, corner by corner
-
-![Lap overview with the three corners to practise first](docs/images/laps.png)
-
-## Learn a track without the racing line
-
-![Training screen](docs/images/training.png)
-
-First the shape of the track, then the braking points, then the tips. Drive a corner well often enough and the beeps disappear there. Short on time? Start a timed training and GP takes you through your weakest corners.
-
-## Car, setup and fuel
-
-<table>
-<tr>
-<td width="50%"><img src="docs/images/setup.png" alt="Setup engineer"><br><b>Setup.</b> Click what you feel, or just say it: "the rear steps out in turn 4".</td>
-<td width="50%"><img src="docs/images/fuel.png" alt="Fuel calculator"><br><b>Fuel.</b> What to take at the start, worked out from your own laps.</td>
-</tr>
-</table>
-
-## What you can ask
-
-GP understands English and Dutch, and always answers in English. A few examples:
-
-| Ask | You hear |
-| --- | --- |
-| "Where am I losing time?" | your weakest corners |
-| "How was my line in the last corner?" | what to do differently |
-| "Where is P1 faster than me?" | the sectors and corners |
-| "How much fuel do I need?" | litres and Virtual Energy |
-| "Do I need to repair?" | whether it pays off |
-| "Box in two laps" | he sets up the stop in time |
-| "The rear steps out in turn 4" | what to change |
-
-To let GP press **Pit Request** for you, give it a keyboard key in the controls of the game.
-
 ## Your data
 
 - GP runs on your own PC. Speech recognition and his voice run there too: **what you say never leaves your PC.**
 - GP asks its server every hour whether there is a new version.
-- **Sharing laps is your choice.** Only after you click *Join* does GP share your fastest laps with the name you pick, fast laps of opponents without a name, and the height of the track. You get the leaderboard and faster reference laps in return.
+- **Sharing laps is your choice.** Only after you click *Join* does GP share your fastest laps with the name you pick, fast laps of opponents without a name, and the height of the track.
 - *Stop sharing* removes everything you sent.
 
 ## Questions and problems
@@ -134,6 +248,12 @@ Set the game to Borderless and switch the overlay on under Options › Overlay.
 </details>
 
 <details>
+<summary>GP does not change my setup</summary>
+
+He only does that in practice and qualifying, in the garage, and not with a fixed setup. Check Options › Pit stop and fuel: *Setup in practice and qualifying* must be on *Call in and apply*. He needs at least three laps with the same problem.
+</details>
+
+<details>
 <summary>Can I use CrewChief at the same time?</summary>
 
 Close CrewChief while driving, otherwise two people talk at once. If CrewChief is installed, GP can use the voices from your own installation. They are not included with GP.
@@ -145,7 +265,7 @@ Close CrewChief while driving, otherwise two people talk at once. If CrewChief i
 Under Options › GP and your voice you choose the languages he listens to. If you say it again in other words, he remembers it.
 </details>
 
-Something else? Open an [issue](https://github.com/Nickinatorz/gp-race-engineer/issues) and tell what you did, what you expected and what happened.
+Something else? [Tell us what happened](https://github.com/Nickinatorz/gp-race-engineer/issues/new/choose).
 
 ## Support GP
 

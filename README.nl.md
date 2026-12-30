@@ -1,28 +1,204 @@
-<p align="center"><img src="docs/images/logo.svg" alt="GP Race Engineer" width="360"></p>
-
-<p align="center"><b>Je eigen race-engineer voor Le Mans Ultimate.</b><br>
-Hij praat met je, luistert naar je en laat precies zien waar je tijd ligt.</p>
+<p align="center"><img src="docs/images/hero.png" alt="Jij rijdt, GP doet de rest. Je eigen race-engineer voor Le Mans Ultimate."></p>
 
 <p align="center"><a href="https://github.com/Nickinatorz/gp-race-engineer/releases/download/v0.9.0-beta/GP-Setup.exe"><b>⬇ Download GP 0.9.0 beta voor Windows</b></a><br>
 <sub>ongeveer 1 GB · Windows 10 of 11, 64-bit · gratis tijdens de bèta</sub></p>
 
-<p align="center"><a href="README.md">English</a></p>
+<p align="center"><a href="README.md">English</a> · <a href="#installeren">Installeren</a> · <a href="#hij-coacht-je-door-elke-bocht">Coaching</a> · <a href="#hij-stelt-je-auto-af">Setup</a> · <a href="#hij-regelt-je-pitstop-en-je-tactiek">Pitstops</a> · <a href="#praat-gewoon-met-hem">Praten met GP</a> · <a href="https://www.paypal.com/donate/?hosted_button_id=BPNRKXN9J9W6U">Doneren</a></p>
+
+Een echte coureur rekent zijn benzine niet zelf uit, gokt niet naar zijn setup en vraagt zich niet af waar hij tijd verliest. Daar heeft hij een engineer voor. **Nu heb jij die ook.**
+
+GP ziet alles wat je auto doet, vergelijkt het met snelle rondes en zegt hardop wat telt, terwijl je rijdt. Hij wacht niet tot je iets vraagt. **En hij leert: van de baan, van je auto en vooral van jou.**
 
 > [!NOTE]
-> **GP is een bèta.** Er kan nog iets misgaan of veranderen. Iets gevonden? Maak een [issue](https://github.com/Nickinatorz/gp-race-engineer/issues) aan.
+> **GP is een bèta.** Er kan nog iets misgaan of veranderen. Iets gevonden? [Meld het hier](https://github.com/Nickinatorz/gp-race-engineer/issues/new/choose).
 
-![Het startscherm met de bochten waar je de meeste tijd verliest](docs/images/start.png)
+GP verstaat Nederlands en Engels en praat zelf Engels. Het scherm kan in allebei.
 
-## In het kort
+## Wat GP uit zichzelf doet
 
-- **Remmen op het goede punt:** aftellen en piepjes voor elk rempunt, uit een snelle voorbeeldronde.
-- **Praten met je engineer:** zeg "GP" of druk op een knop op je stuur en stel je vraag. Hij verstaat Nederlands en antwoordt in het Engels.
-- **Zien waar je tijd ligt:** elke bocht vergeleken met een snellere ronde, met één duidelijke tip.
-- **Rijden tegen een ghost in 3D:** je eigen ronde naast het voorbeeld, met rem, gas en stuur.
-- **Benzine en pitstops:** hij rekent uit wat je nodig hebt en vult het pitmenu in.
-- **Hulp met je setup:** zeg wat de auto doet en hij zegt wat je moet veranderen.
+| Wat er gebeurt | Wat GP doet |
+| --- | --- |
+| 🔧 Je auto heeft ronde na ronde hetzelfde probleem | Roept je binnen, **past de setup aan** in de garage en kijkt na drie rondes of het echt hielp. Zo niet, dan zet hij het terug. |
+| 🛞 Je maakt een pitstop | **Vult het pitmenu in:** benzine, energie, banden en reparatie. Hij werkt het bij tot je in je box staat. |
+| ⏱️ Zijn nieuwe banden het waard? | Meet per wiel de slijtage en wat die per ronde kost. Nieuwe banden komen er alleen op als ze meer tijd opleveren dan ze kosten, of als het moet. |
+| 💥 Je hebt schade in een race | Meet wat die je per ronde kost en rekent het uit: **repareren of doorrijden.** |
+| ⛽ Sparen scheelt een stop | Rekent uit of dat sneller is en zegt dan per bocht wanneer je van het gas gaat. |
+| 🎯 Je schiet een bocht door | **Verschuift je rempunt** voor de volgende ronde, en schuift het terug als het goed gaat. |
+| 🎓 Je kent een bocht uit je hoofd | Haalt daar in de training de piepjes weg, zodat je hem echt zelf rijdt. |
+| ⚔️ Je zit vast achter iemand | Zoekt de bocht waar je het dichtst bij komt en zegt waar je kunt aanvallen. |
+| 🚫 Je ronde is ongeldig | Zegt waar je van de baan ging en aan welke kant, en waarschuwt je daar de volgende rondes. |
 
-Het scherm kan in het Nederlands of Engels.
+Alles is apart uit te zetten. Jij hebt altijd het laatste woord.
+
+## Hij coacht je door elke bocht
+
+![Eén bocht met GP: de versnelling, het aftellen, de remtoon, insturen, de binnenkant, en wat GP leert voor de volgende ronde](docs/images/corner.png)
+
+Dit is het hart van GP. Geen lijst tips na afloop, maar hulp **precies op de plek waar je die nodig hebt**, elke ronde weer.
+
+**Je voorbeeld is een ronde die echt te rijden is.** GP neemt de beste stukken van de snelste rondes die hij kent, en verbindt ze alleen waar de auto's op dezelfde plek even snel rijden. Die rondes haalt hij uit je eigen replays, dus je leert van de rijders tegen wie je racet.
+
+**En dan past hij zich aan jou aan.** Na elke bocht kijkt hij naar je rem, gas, stuur, lijn en grip:
+
+- **Je eigen rempunten.** Te hard de bocht in? Dan komt het punt naar voren. Gaat het goed? Dan schuift het in stapjes terug naar de snelle ronde. Koude banden en slipstream tellen ook mee.
+- **De goede versnelling.** Alleen als een andere aantoonbaar sneller is dan die jij nu gebruikt.
+- **Je lijn.** "Lesmo 1: get 1 metre closer to the apex." Alleen als je het bijna elke ronde zo doet en het tijd kost.
+- **Je handen en voeten.** Waar je instuurt, hoe rustig je stuurt, hoe hard je remt en of je van het gas gaat waar dat niet hoeft.
+- **Je auto.** Met of zonder ABS: in een LMP of Hypercar hoor je aan de toon hoe ver je van de rem moet, zodat je wielen niet blokkeren.
+
+GP kent zelfs het verschil tussen **een versleten band, een verkeerde setup en je rijstijl**, en geeft het antwoord dat daarbij past.
+
+<p align="center"><img src="docs/images/braking.png" alt="Hoe snelle rijders de rem loslaten, in GT3 en LMP2" width="780"></p>
+
+## Hij leert je een baan, en doet dan een stap terug
+
+![Het trainingsscherm](docs/images/training.png)
+
+Wil je zonder racelijn rijden? GP bouwt het op als een echte coach:
+
+1. **De vorm.** Zoals een bijrijder: "straight, then chicane, right, left".
+2. **De rempunten.** Waar je remt, en wat je daar ziet.
+3. **De tips.** Pas dan zegt hij wat er sneller kan.
+4. **Zonder hulp.** Rijd je een bocht vaak genoeg goed, dan verdwijnt eerst het aftellen en daarna de piep. Gaat het weer mis, dan komt de hulp terug.
+
+- **Eén bocht tegelijk.** GP kiest de bocht waar je het meest wint en blijft daarbij tot het drie keer achter elkaar lukt.
+- **Training op tijd.** Zeg "start een training van 20 minuten": een ronde inrijden, je zwakste bochten en een laatste ronde met een score.
+- **De examenronde.** Eén ronde zonder hulp, daarna een cijfer per bocht.
+- **Een weekplan.** Kies je race en GP brengt je er stap voor stap heen: de baan, je zwakke bochten, het examen, racetempo en benzine.
+- **Regen.** Nog nooit in de regen gereden op deze baan? Dan schat hij hoeveel eerder je moet remmen, en meet hij het zodra je een natte ronde hebt.
+
+## Hij stelt je auto af
+
+```mermaid
+flowchart LR
+    A[Jij rijdt] --> B[GP meet<br>elke bocht]
+    B --> C{Zelfde probleem in<br>3 van 4 rondes?}
+    C -- nee --> A
+    C -- ja --> D["Box, box"]
+    D --> E[GP verandert<br>één instelling]
+    E --> F[Jij rijdt<br>3 rondes]
+    F --> G{Beter?}
+    G -- ja --> H[Zo houden]
+    G -- nee --> I[Terugzetten]
+```
+
+GP ziet onderstuur, overstuur, blokkerende wielen, doorslippen en te weinig topsnelheid in je metingen. In de training en kwalificatie roept hij je binnen, voert **één wijziging** door in de garage van het spel en laat je rijden. Daarna is hij eerlijk: werd je er sneller van of niet?
+
+> **GP:** "Box, box. You keep getting understeer in fast corners. Go back to the garage and I'll set a softer front anti-roll bar, by 1 click."
+
+Voel je zelf iets? Zeg het gewoon: **"de achterkant breekt uit in bocht 4"**. Hij kijkt het na in je metingen en zegt of het de auto is, je banden of je rijstijl. Is het de auto, dan zegt hij wat er moet veranderen en hoeveel clicks.
+
+- Hij zet de goede **fuel ratio**, zodat je benzine en Virtual Energy tegelijk op zijn.
+- Zeg in de training "zet benzine klaar voor de kwalificatie", en het staat goed als je daar bent.
+- Vaste setup? Dan adviseert hij alleen wat je tijdens het rijden kunt verstellen, zoals rembalans en tractiecontrole.
+
+<table>
+<tr>
+<td width="50%"><img src="docs/images/setup.png" alt="Setup-engineer"><br><b>Setup.</b> Klik aan wat je voelt en zie wat helpt.</td>
+<td width="50%"><img src="docs/images/fuel.png" alt="Benzine uitrekenen"><br><b>Benzine.</b> Wat je bij de start meeneemt, uit je eigen rondes.</td>
+</tr>
+</table>
+
+## Hij regelt je pitstop en je tactiek
+
+Jij zegt **"box over twee rondes"**. GP doet de rest:
+
+1. Hij herinnert je eraan bij het begin van de goede ronde en vraagt de stop aan.
+2. Hij vult benzine, energie, banden en reparatie in het pitmenu in.
+3. Hij telt af naar je box: "box in 3, 2, 1".
+4. Hij zegt wanneer je weg mag en of de baan vrij is.
+
+Wil je iets anders? Zeg "geen nieuwe banden", "alleen voorbanden", "tank 20 liter" of "niet repareren". Wat jij wilt, gaat altijd voor.
+
+**Schade: repareren of doorrijden?** Na een klap meet GP je sectortijden. Hij vergelijkt wat de schade tot de finish kost met de hele stop:
+
+> **GP:** "The damage costs 1.2 seconds a lap. Pit for repairs, that gains 14 seconds by the end."
+>
+> **GP:** "The damage costs 0.4 seconds a lap. Stay out, repairs cost 20 seconds more than they gain."
+
+**Tactiek, elke ronde opnieuw berekend:** voluit rijden, een stop besparen, of een extra stop voor verse banden. Met jouw tempo, verbruik en slijtage, en met wat je tegenstanders doen. Is sparen sneller, dan begint hij met je aan lift and coast en past hij dat elke ronde aan.
+
+**Bijna leeg of een lekke band?** Dan roept hij je binnen voordat je iets hoeft te vragen.
+
+## Hij is er de hele race bij
+
+![Het livescherm: verschil met het voorbeeld, het volgende rempunt, de kaart en het gesprek met GP](docs/images/live.png)
+
+- **Voor de start:** een korte briefing met je startplek, benzine, kans op regen en waar je op moet letten.
+- **Eerste ronde:** eerdere rempunten, want het is druk en je banden zijn koud.
+- **Naast je:** auto links, auto rechts, vrij.
+- **Om je heen:** gaten, tegenstanders die stoppen, snellere klassen, gele vlaggen met de sector, en hoe ver een stilstaande auto nog is.
+- **Aanvallen en verdedigen:** waar je erlangs kunt, en waar je je lijn moet beschermen.
+- **Kwalificatie:** of je banden klaar zijn, hoeveel snelle rondes er nog in passen, en per sector of je sneller bent.
+- **Je auto:** te hete banden en remmen, olie en water, en of het vrij is na een spin.
+- **Je hoofd:** worden je rondetijden ineens wisselend? Dan zegt hij dat je even adem moet halen.
+
+Praat hij te veel? Kies weinig, normaal of veel. Of zeg gewoon "wees stil".
+
+## Praat gewoon met hem
+
+Zeg **"GP"** of druk op een knop op je stuur. Hij antwoordt hardop en onthoudt waar jullie het over hadden.
+
+| Jij zegt | GP |
+| --- | --- |
+| "Waar verlies ik tijd?" | noemt je zwakste bochten en wat je daar moet doen |
+| "Hoe was mijn lijn in de laatste bocht?" | kijkt naar die ene bocht |
+| "Waar is P1 sneller dan ik?" | geeft de sectoren en bochten |
+| "Haal ik hem nog in?" | rekent het uit met jullie rondetijden |
+| "Wat is de beste tactiek?" | vergelijkt de mogelijkheden |
+| "Welke banden adviseer je?" | kijkt naar de baan, de voorspelling en je slijtage |
+| "Ik heb de muur geraakt" | kijkt naar de schade en zegt wat je moet doen |
+| "Zou je iets aan de setup veranderen?" | doet een voorstel, of zegt dat het goed is |
+
+Snapt hij je niet? Zeg het in andere woorden, en **hij leert jouw woorden ook**.
+
+## Na je sessie
+
+### Race tegen je ghost
+
+<p align="center"><img src="docs/images/ghost.webp" alt="Bewegend 3D-beeld: jouw auto in blauw en de ghost in oranje, met rem, gas en stuur"></p>
+
+Je ronde in 3D naast de snelste ronde die GP kent, je eigen beste, of de theoretisch snelste. Je ziet wanneer de ghost remt, stuurt en weer op het gas gaat. Kijk rond, zoom in, of bekijk het vertraagd.
+
+### Weet wat je nu moet oefenen
+
+![Het verslag met de drie bochten om te oefenen](docs/images/report.png)
+
+Na elke sessie krijg je een verslag: wat beter ging, waar je tijd ligt en wat je de volgende keer oefent. Na een race ook waar je plekken won en verloor, en wat je stops kostten.
+
+<details>
+<summary><b>Meer beelden</b></summary>
+
+**Start:** de bochten waar je tijd ligt, op de kaart
+
+![Startscherm](docs/images/start.png)
+
+**Elke ronde, bocht voor bocht**
+
+![Rondes](docs/images/laps.png)
+
+**De overlay**
+
+![Instellingen van de overlay](docs/images/overlay.png)
+
+</details>
+
+## Bovenop het spel
+
+GP kan losse vakjes over het spel tonen: rempunt, kaart, pedalen, stuur en meer. In de training tekent hij ook **een racelijn in de stijl van het spel**, die het voorbeeld volgt, van kleur verandert met je snelheid en vervaagt in bochten die je kent.
+
+Zet het spel hiervoor op **Borderless**. In Fullscreen en VR werkt het niet, maar alles wat GP zegt wel.
+
+## Samen sneller
+
+Klik op *Meedoen* als je wilt, en kies een naam. Je krijgt een **ranglijst**, en snelle rondes van andere GP-rijders worden je voorbeeld. Hoe meer mensen met GP rijden, hoe beter hij wordt voor iedereen.
+
+## Wat aan jou blijft
+
+- GP rijdt nooit. Jij stuurt, remt en geeft gas.
+- Jij beslist wanneer je stopt. Hij bereidt het voor en rekent het uit.
+- Wil je dat hij voor je op **Pit Request** drukt? Geef die dan een toets van je toetsenbord bij de besturing van het spel.
+- Hij meet in plaats van te gokken. Heeft hij nog te weinig rondes, dan zegt hij dat.
 
 ## Installeren
 
@@ -39,18 +215,25 @@ Tijdens het installeren heb je ongeveer 3 GB vrije ruimte nodig. Je hoeft verder
 
 ## Jouw gegevens
 
-- GP draait op je eigen pc. Ook wat je zegt, gaat nooit van je pc af.
+- GP draait op je eigen pc. Ook wat je zegt, gaat **nooit van je pc af**.
 - GP vraagt elk uur aan zijn server of er een nieuwe versie is.
 - **Rondes delen kies je zelf.** Pas als je op *Meedoen* klikt, deelt GP jouw snelste rondes met de naam die je kiest, snelle rondes van tegenstanders zonder naam, en de hoogte van de baan. Met *Stoppen met delen* verdwijnt alles wat jij stuurde.
 
-## Goed om te weten
+## Vragen en problemen
 
-- Zet het spel op **Borderless** voor de overlay. In Fullscreen en VR werkt die niet.
-- Sluit CrewChief tijdens het rijden. Staat het op je pc, dan kan GP de stemmen daaruit gebruiken.
-- De schermafbeeldingen komen uit de demo. De [Engelse pagina](README.md) heeft meer beelden en voorbeelden.
+- **Ik hoor niets.** Kijk naar het luidsprekertje bovenin GP en naar Opties › Geluid.
+- **De overlay verschijnt niet.** Zet het spel op Borderless en de overlay aan bij Opties › Overlay.
+- **GP verandert mijn setup niet.** Dat doet hij alleen in training en kwalificatie, in de garage, en niet bij een vaste setup. Hij heeft minstens drie rondes met hetzelfde probleem nodig.
+- **CrewChief erbij?** Sluit het tijdens het rijden, anders praten er twee tegelijk. Staat het op je pc, dan kan GP de stemmen daaruit gebruiken. Ze zitten niet bij GP.
+
+Iets anders? [Vertel wat er gebeurde](https://github.com/Nickinatorz/gp-race-engineer/issues/new/choose).
 
 ## GP steunen
 
 GP is een hobbyproject. Word je er sneller van, dan is een donatie heel welkom: **[Doneren via PayPal](https://www.paypal.com/donate/?hosted_button_id=BPNRKXN9J9W6U)**
 
-GP is niet gemaakt of goedgekeurd door Studio 397 of Motorsport Games.
+## Over GP
+
+De schermafbeeldingen komen uit de demo. De broncode is niet openbaar. GP gebruikt onderdelen van anderen, zie [LICENSES.txt](LICENSES.txt).
+
+GP is niet gemaakt of goedgekeurd door Studio 397 of Motorsport Games. Le Mans Ultimate is een merk van zijn eigenaar.
