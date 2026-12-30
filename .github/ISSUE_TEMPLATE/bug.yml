@@ -1,0 +1,39 @@
+name: Something does not work
+description: Tell what goes wrong, in English or Dutch
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: Everything you write here is public. Please leave out personal details.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happens?
+      description: What did you do, what did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: GP version
+      description: You see it under the logo, for example Beta 0.9.0
+    validations:
+      required: true
+  - type: dropdown
+    id: part
+    attributes:
+      label: Which part?
+      options: [Voice and questions, Beeps and coaching, Overlay, Lap analysis, Setup advice, Pit stop and fuel, Installing or updating, Something else]
+    validations:
+      required: true
+  - type: input
+    id: car
+    attributes:
+      label: Track, car and session
+      placeholder: Monza, McLaren 720S GT3, practice
+  - type: textarea
+    id: more
+    attributes:
+      label: Screenshot or extra information
+      description: You can drag a picture into this box.
