@@ -1,7 +1,7 @@
 <p align="center"><img src="docs/images/hero.png" alt="Jij rijdt, GP doet de rest. Je eigen race-engineer voor Le Mans Ultimate."></p>
 
 <p align="center"><a href="https://github.com/Nickinatorz/gp-race-engineer/releases/latest/download/GP-Setup.exe"><img src="docs/images/download-nl.png" alt="Download GP voor Windows" width="400"></a><br>
-<sub>GP 0.9.3 beta · ongeveer 1 GB · 64-bit</sub></p>
+<sub>GP 0.9.4 beta · ongeveer 1 GB · 64-bit</sub></p>
 
 <p align="center"><a href="README.md">English</a> · <a href="#installeren">Installeren</a> · <a href="#hij-coacht-je-door-elke-bocht">Coaching</a> · <a href="#hij-stelt-je-auto-af">Setup</a> · <a href="#hij-regelt-je-pitstop-en-je-tactiek">Pitstops</a> · <a href="#praat-gewoon-met-hem">Praten met GP</a> · <a href="https://www.paypal.com/donate/?hosted_button_id=BPNRKXN9J9W6U">Doneren</a></p>
 
@@ -61,6 +61,7 @@ Wil je zonder racelijn rijden? GP bouwt het op als een echte coach:
 3. **De tips.** Pas dan zegt hij wat er sneller kan.
 4. **Zonder hulp.** Rijd je een bocht vaak genoeg goed, dan verdwijnt eerst het aftellen en daarna de piep. Gaat het weer mis, dan komt de hulp terug.
 
+- **"Praat me door deze baan."** GP legt de baan bocht voor bocht uit.
 - **Eén bocht tegelijk.** GP kiest de bocht waar je het meest wint en blijft daarbij tot het drie keer achter elkaar lukt.
 - **Training op tijd.** Zeg "start een training van 20 minuten": een ronde inrijden, je zwakste bochten en een laatste ronde met een score.
 - **De examenronde.** Eén ronde zonder hulp, daarna een cijfer per bocht.
@@ -113,6 +114,8 @@ Voel je zelf iets? Zeg het gewoon: **"de achterkant breekt uit in bocht 4"**. Hi
 
 - Hij zet de goede **fuel ratio**, zodat je benzine en Virtual Energy tegelijk op zijn.
 - Zeg in de training "zet benzine klaar voor de kwalificatie", en het staat goed als je daar bent.
+- **Alles wat je aan je auto kunt instellen**, van vleugel en dempers tot remkoeling: je ziet het op één pagina met een korte uitleg, en past het in de garage aan op het scherm of met je stem: "zet mijn achtervleugel twee clicks hoger". Elke wijziging kun je terugdraaien.
+- **Je snelste setups:** GP onthoudt met welke setup je reed en kan hem terugzetten.
 - Vaste setup? Dan adviseert hij alleen wat je tijdens het rijden kunt verstellen, zoals rembalans en tractiecontrole.
 
 <table>
@@ -140,6 +143,8 @@ Wil je iets anders? Zeg "geen nieuwe banden", "alleen voorbanden", "tank 20 lite
 > **GP:** "The damage costs 0.4 seconds a lap. Stay out, repairs cost 20 seconds more than they gain."
 
 **Tactiek, elke ronde opnieuw berekend:** voluit rijden, een stop besparen, of een extra stop voor verse banden. Met jouw tempo, verbruik en slijtage, en met wat je tegenstanders doen. Is sparen sneller, dan begint hij met je aan lift and coast en past hij dat elke ronde aan.
+
+**Plan A, B en C.** GP houdt andere plannen klaar en zegt het als er een beter wordt. Vraag hoeveel benzine je nodig hebt, en hij biedt aan het in te stellen.
 
 **Bijna leeg of een lekke band?** Dan roept hij je binnen voordat je iets hoeft te vragen.
 
@@ -173,6 +178,10 @@ Zeg **"GP"** of druk op een knop op je stuur. Hij antwoordt hardop en onthoudt w
 | "Ik heb de muur geraakt" | kijkt naar de schade en zegt wat je moet doen |
 | "Zou je iets aan de setup veranderen?" | doet een voorstel, of zegt dat het goed is |
 
+Dat is maar een klein deel. Op de pagina **Vragen** in GP staan meer dan 200 dingen die je kunt zeggen, en je kunt er zelf zinnen bij zetten.
+
+**Kies hoe hij klinkt.** GP en de spotter kunnen elk een eigen stem krijgen, met of zonder radiogeluid en piepjes. Ook kies je via welke luidspreker of headset hij praat.
+
 Snapt hij je niet? Zeg het in andere woorden, en **hij leert jouw woorden ook**.
 
 ## Na je sessie
@@ -187,7 +196,7 @@ Je ronde in 3D naast de snelste ronde die GP kent, je eigen beste, of de theoret
 
 ![Het verslag met de drie bochten om te oefenen](docs/images/report.png)
 
-Na elke sessie krijg je een verslag: wat beter ging, waar je tijd ligt en wat je de volgende keer oefent. Na een race ook waar je plekken won en verloor, en wat je stops kostten.
+Na elke sessie krijg je een verslag: wat beter ging, waar je tijd ligt en wat je de volgende keer oefent. Na een race ook waar je plekken won en verloor, en wat je stops kostten. Je krijgt ook een plaatje van je uitslag om te delen, en de seizoenspagina toont al je races.
 
 <details>
 <summary><b>Meer beelden</b></summary>

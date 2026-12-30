@@ -1,5 +1,25 @@
 # Changelog
 
+## 0.9.4 beta - 30 December 2026
+
+- New voices, with a separate choice for GP and the spotter. You can also set the radio sound and the radio beeps.
+- Full setup support: GP reads and explains every setting your car has, and can change it in the garage, on screen or by voice. Try "set my rear wing two clicks higher". You can undo every change.
+- Advice for brake bias, ABS, traction control, power cut, slip angle and brake migration, also during a race.
+- Setup advice now also looks at brake, water and oil temperatures and the rev limiter.
+- Your fastest setups: GP remembers which setup you drove and can put it back.
+- The racing line now appears during your first laps on a new track and stays visible in the wet.
+- "Talk me through this track": GP explains the track corner by corner.
+- A briefing before the race, and plan A, B and C for your strategy.
+- Ask how much fuel you need and GP offers to set it for you.
+- Stint coach: GP tells you when your pace drops and why. He also warns you when a timed race may get an extra lap.
+- After a race you get a picture of your result on the Live page, ready to share. The new season page shows all your races.
+- A page with more than 200 things you can ask, in English and Dutch. You can also add your own phrases.
+- Microphone test, and choose which speakers or headset GP uses.
+- A yellow flag far away no longer interrupts the coach.
+- GP understands many more questions.
+- Fixed: short freezes, overlay boxes that stayed visible after moving them, and gear tips that were skipped.
+- This update is about 124 MB because of the new voices. Close GP completely once after updating, then start it again.
+
 ## 0.9.3 beta - 30 December 2026
 
 - You now get fast laps of other GP drivers right away

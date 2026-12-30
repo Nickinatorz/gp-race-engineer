@@ -1,7 +1,7 @@
 <p align="center"><img src="docs/images/hero.png" alt="You drive. GP does the rest. Your own race engineer for Le Mans Ultimate."></p>
 
 <p align="center"><a href="https://github.com/Nickinatorz/gp-race-engineer/releases/latest/download/GP-Setup.exe"><img src="docs/images/download-en.png" alt="Download GP for Windows" width="400"></a><br>
-<sub>GP 0.9.3 beta · about 1 GB · 64-bit</sub></p>
+<sub>GP 0.9.4 beta · about 1 GB · 64-bit</sub></p>
 
 <p align="center"><a href="README.nl.md">Nederlands</a> · <a href="#install">Install</a> · <a href="#he-coaches-you-through-every-corner">Coaching</a> · <a href="#he-sets-up-your-car">Setup</a> · <a href="#he-runs-your-pit-stop-and-your-strategy">Pit stops</a> · <a href="#just-talk-to-him">Talk to GP</a> · <a href="https://www.paypal.com/donate/?hosted_button_id=BPNRKXN9J9W6U">Donate</a></p>
 
@@ -59,6 +59,7 @@ Want to drive without the racing line? GP builds it up like a real coach:
 3. **The tips.** Only then does he tell you what can be faster.
 4. **Without help.** Drive a corner well often enough and first the countdown disappears, then the beep. Make mistakes again, and the help comes back.
 
+- **"Talk me through this track."** GP explains the track corner by corner.
 - **One corner at a time.** GP picks the corner where you gain the most and stays on it until you get it right three times in a row.
 - **Training against the clock.** Say "start a 20 minute training": a warm-up lap, your weakest corners, and a final lap with a score.
 - **The exam lap.** One lap without any help, then a mark for every corner.
@@ -111,6 +112,8 @@ Do you feel something yourself? Just say it: **"the rear steps out in turn 4"**.
 
 - He sets the right **fuel ratio**, so that your fuel and Virtual Energy run out at the same moment.
 - Say "set the fuel for qualifying" in practice, and it is ready when you get there.
+- **Every setting of your car**, from wing and dampers to brake ducts: see it on one page with a short explanation, and change it in the garage on screen or by voice: "set my rear wing two clicks higher". You can undo every change.
+- **Your fastest setups:** GP remembers which setup you drove and can put it back.
 - Fixed setup? Then he only advises what you can change while driving, such as brake bias and traction control.
 
 <table>
@@ -138,6 +141,8 @@ Want something else? Say "no new tyres", "only fronts", "add twenty litres" or "
 > **GP:** "The damage costs 0.4 seconds a lap. Stay out, repairs cost 20 seconds more than they gain."
 
 **Strategy, worked out again every lap:** flat out, saving a stop, or an extra stop for fresh tyres. With your own pace, fuel and wear, and with what your rivals do. If saving is faster, he starts lift and coast with you and adjusts it every lap.
+
+**Plan A, B and C.** GP keeps other plans ready and tells you when one becomes better. Ask how much fuel you need, and he offers to set it for you.
 
 **Running low or a puncture?** He calls you in before you have to ask.
 
@@ -171,6 +176,10 @@ Say **"GP"** or press a button on your wheel. He understands English and Dutch, 
 | "I hit the wall" | checks the damage and tells you what to do |
 | "Would you change anything on the setup?" | makes a proposal, or says it is fine |
 
+That is only a small part. The **Phrases** page in GP shows more than 200 things you can say, and you can add your own.
+
+**Choose how he sounds.** GP and the spotter can each have their own voice, with or without radio sound and radio beeps. You also choose which speakers or headset he uses.
+
 Does he not understand you? Say it in other words, and **he learns your words too**.
 
 ## After your session
@@ -185,7 +194,7 @@ Your lap in 3D next to the fastest lap GP knows, your own best, or the theoretic
 
 ![The report with the three corners to practise next time](docs/images/report.png)
 
-After every session you get a report: what got better, where your time is and what to practise next. After a race also where you won and lost places, and what your stops cost.
+After every session you get a report: what got better, where your time is and what to practise next. After a race also where you won and lost places, and what your stops cost. You also get a picture of your result to share, and the season page shows all your races.
 
 <details>
 <summary><b>More pictures</b></summary>
@@ -244,7 +253,7 @@ certutil -hashfile GP-Setup.exe SHA256
 The result should be:
 
 ```
-389888db3afd12b0efb09ec03460b93cf1c19bbae4080217542a4de87a649ad7
+57179449fb0ac1bde55c571cb9aeab531312458ddd6a895ed6e85f86eac1ea6b
 ```
 
 </details>
