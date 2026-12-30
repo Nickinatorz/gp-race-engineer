@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.9.1 beta - 30 December 2026
+
+- Donate now opens in a window inside GP
+
 ## 0.9.0 beta - 30 December 2026
 
 First public beta.

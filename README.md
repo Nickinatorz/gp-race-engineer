@@ -1,6 +1,6 @@
 <p align="center"><img src="docs/images/hero.png" alt="You drive. GP does the rest. Your own race engineer for Le Mans Ultimate."></p>
 
-<p align="center"><a href="https://github.com/Nickinatorz/gp-race-engineer/releases/download/v0.9.0-beta/GP-Setup.exe"><b>⬇ Download GP 0.9.0 beta for Windows</b></a><br>
+<p align="center"><a href="https://github.com/Nickinatorz/gp-race-engineer/releases/latest/download/GP-Setup.exe"><b>⬇ Download GP 0.9.1 beta for Windows</b></a><br>
 <sub>about 1 GB · Windows 10 or 11, 64-bit · free during the beta</sub></p>
 
 <p align="center"><a href="README.nl.md">Nederlands</a> · <a href="#install">Install</a> · <a href="#he-coaches-you-through-every-corner">Coaching</a> · <a href="#he-sets-up-your-car">Setup</a> · <a href="#he-runs-your-pit-stop-and-your-strategy">Pit stops</a> · <a href="#just-talk-to-him">Talk to GP</a> · <a href="https://www.paypal.com/donate/?hosted_button_id=BPNRKXN9J9W6U">Donate</a></p>
@@ -200,7 +200,7 @@ Click *Join* if you like, and pick a name. You get a **leaderboard**, and fast l
 
 ## Install
 
-1. Download [**GP-Setup.exe**](https://github.com/Nickinatorz/gp-race-engineer/releases/download/v0.9.0-beta/GP-Setup.exe) and open it.
+1. Download [**GP-Setup.exe**](https://github.com/Nickinatorz/gp-race-engineer/releases/latest/download/GP-Setup.exe) and open it.
 2. Windows may show a warning, because GP has no paid certificate. Choose **More info**, then **Run anyway**.
 3. GP starts with a short tour: language, sound, talking to GP and the overlay.
 4. Start Le Mans Ultimate and drive. GP finds the game by itself.
@@ -221,7 +221,7 @@ certutil -hashfile GP-Setup.exe SHA256
 The result should be:
 
 ```
-995000e30cf68c2695664a33c32069a8d760a2f71d3c8f3b3b166fbcf02fdd49
+0730052cbc99c34797ce58f36895c54587a90c5df19ad79d3353e877af1db7b3
 ```
 
 </details>

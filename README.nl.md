@@ -1,6 +1,6 @@
 <p align="center"><img src="docs/images/hero.png" alt="Jij rijdt, GP doet de rest. Je eigen race-engineer voor Le Mans Ultimate."></p>
 
-<p align="center"><a href="https://github.com/Nickinatorz/gp-race-engineer/releases/download/v0.9.0-beta/GP-Setup.exe"><b>⬇ Download GP 0.9.0 beta voor Windows</b></a><br>
+<p align="center"><a href="https://github.com/Nickinatorz/gp-race-engineer/releases/latest/download/GP-Setup.exe"><b>⬇ Download GP 0.9.1 beta voor Windows</b></a><br>
 <sub>ongeveer 1 GB · Windows 10 of 11, 64-bit · gratis tijdens de bèta</sub></p>
 
 <p align="center"><a href="README.md">English</a> · <a href="#installeren">Installeren</a> · <a href="#hij-coacht-je-door-elke-bocht">Coaching</a> · <a href="#hij-stelt-je-auto-af">Setup</a> · <a href="#hij-regelt-je-pitstop-en-je-tactiek">Pitstops</a> · <a href="#praat-gewoon-met-hem">Praten met GP</a> · <a href="https://www.paypal.com/donate/?hosted_button_id=BPNRKXN9J9W6U">Doneren</a></p>
@@ -202,7 +202,7 @@ Klik op *Meedoen* als je wilt, en kies een naam. Je krijgt een **ranglijst**, en
 
 ## Installeren
 
-1. Download [**GP-Setup.exe**](https://github.com/Nickinatorz/gp-race-engineer/releases/download/v0.9.0-beta/GP-Setup.exe) en open het.
+1. Download [**GP-Setup.exe**](https://github.com/Nickinatorz/gp-race-engineer/releases/latest/download/GP-Setup.exe) en open het.
 2. Windows kan waarschuwen, omdat GP geen betaald certificaat heeft. Kies **Meer informatie** en dan **Toch uitvoeren**.
 3. GP begint met een korte rondleiding.
 4. Start Le Mans Ultimate en ga rijden. GP vindt het spel vanzelf.
