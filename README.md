@@ -6,7 +6,7 @@ He talks to you, listens to you, and shows you exactly where your lap time is.</
 <p align="center"><a href="https://github.com/Nickinatorz/gp-race-engineer/releases/download/v0.9.0-beta/GP-Setup.exe"><b>⬇ Download GP 0.9.0 beta for Windows</b></a><br>
 <sub>about 1 GB · Windows 10 or 11, 64-bit · free during the beta</sub></p>
 
-<p align="center"><a href="README.nl.md">Nederlands</a> · <a href="#install">Install</a> · <a href="#what-you-can-ask">What you can ask</a> · <a href="#questions-and-problems">Help</a> · <a href="https://paypal.me/nickpaul1994">Donate</a></p>
+<p align="center"><a href="README.nl.md">Nederlands</a> · <a href="#install">Install</a> · <a href="#what-you-can-ask">What you can ask</a> · <a href="#questions-and-problems">Help</a> · <a href="https://www.paypal.com/donate/?hosted_button_id=BPNRKXN9J9W6U">Donate</a></p>
 
 > [!NOTE]
 > **GP is a beta.** Things can still go wrong or change. Found something? Open an [issue](https://github.com/Nickinatorz/gp-race-engineer/issues).
@@ -149,7 +149,7 @@ Something else? Open an [issue](https://github.com/Nickinatorz/gp-race-engineer/
 
 ## Support GP
 
-GP is a hobby project. If it makes you faster, a donation is very welcome: **[paypal.me/nickpaul1994](https://paypal.me/nickpaul1994)**
+GP is a hobby project. If it makes you faster, a donation is very welcome: **[Donate with PayPal](https://www.paypal.com/donate/?hosted_button_id=BPNRKXN9J9W6U)**
 
 ## About
 

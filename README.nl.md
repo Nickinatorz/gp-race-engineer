@@ -51,6 +51,6 @@ Tijdens het installeren heb je ongeveer 3 GB vrije ruimte nodig. Je hoeft verder
 
 ## GP steunen
 
-GP is een hobbyproject. Word je er sneller van, dan is een donatie heel welkom: **[paypal.me/nickpaul1994](https://paypal.me/nickpaul1994)**
+GP is een hobbyproject. Word je er sneller van, dan is een donatie heel welkom: **[Doneren via PayPal](https://www.paypal.com/donate/?hosted_button_id=BPNRKXN9J9W6U)**
 
 GP is niet gemaakt of goedgekeurd door Studio 397 of Motorsport Games.
