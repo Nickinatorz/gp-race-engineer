@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.9.2 beta - 30 December 2026
+
+- New track map: see at a glance in which corners you lose or gain time
+- On the live map every class has its own colour, and you can make the map bigger
+- Fresh look for the Live screen
+
 ## 0.9.1 beta - 30 December 2026
 
 - Donate now opens in a window inside GP
