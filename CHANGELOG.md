@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.9.3 beta - 30 December 2026
+
+- You now get fast laps of other GP drivers right away
+- Sharing track data is on by default and anonymous. You can switch it off at any time
+- The leaderboard only shows you if you choose a name
+
 ## 0.9.2 beta - 30 December 2026
 
 - New track map: see at a glance in which corners you lose or gain time

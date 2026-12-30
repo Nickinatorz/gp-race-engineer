@@ -1,7 +1,7 @@
 <p align="center"><img src="docs/images/hero.png" alt="You drive. GP does the rest. Your own race engineer for Le Mans Ultimate."></p>
 
 <p align="center"><a href="https://github.com/Nickinatorz/gp-race-engineer/releases/latest/download/GP-Setup.exe"><img src="docs/images/download-en.png" alt="Download GP for Windows" width="400"></a><br>
-<sub>GP 0.9.2 beta · about 1 GB · 64-bit</sub></p>
+<sub>GP 0.9.3 beta · about 1 GB · 64-bit</sub></p>
 
 <p align="center"><a href="README.nl.md">Nederlands</a> · <a href="#install">Install</a> · <a href="#he-coaches-you-through-every-corner">Coaching</a> · <a href="#he-sets-up-your-car">Setup</a> · <a href="#he-runs-your-pit-stop-and-your-strategy">Pit stops</a> · <a href="#just-talk-to-him">Talk to GP</a> · <a href="https://www.paypal.com/donate/?hosted_button_id=BPNRKXN9J9W6U">Donate</a></p>
 
@@ -74,7 +74,7 @@ GP learns from real laps. If he does not know a track yet, there are **no brakin
 - **You.** Your own first valid lap.
 - **Someone in your session.** GP follows the other cars while you are on the server. As soon as a driver in your class finishes a valid lap, he can use it.
 - **Your replays.** GP reads the laps of the drivers you raced against.
-- **Other GP drivers.** If you clicked *Join*, GP fetches their fast laps by himself.
+- **Other GP drivers.** GP fetches their fast laps by himself, as long as sharing is on.
 
 **After that he always aims for the fastest.** When someone in your session is faster, that lap becomes part of your example, and your braking points move along after your lap. GP saves those laps on your PC, so the next time you drive there, he can help you from the first corner.
 
@@ -212,7 +212,7 @@ Set the game to **Borderless** for this. It does not work in Fullscreen or VR, b
 
 ## Faster together
 
-Click *Join* if you like, and pick a name. You get a **leaderboard**, and fast laps of other GP drivers become your example. The more people drive with GP, the better he gets for everyone.
+GP drivers help each other. You get **fast laps of other GP drivers as your example right away**, and your fast laps help them. This is on by default and anonymous. Want to be on the **leaderboard**? Pick a name. The more people drive with GP, the better he gets for everyone.
 
 ## What stays with you
 
@@ -244,7 +244,7 @@ certutil -hashfile GP-Setup.exe SHA256
 The result should be:
 
 ```
-a36fce57bdbf525222c0c99544ce692c6715555c0090a26f26ff968ed562582d
+389888db3afd12b0efb09ec03460b93cf1c19bbae4080217542a4de87a649ad7
 ```
 
 </details>
@@ -253,8 +253,9 @@ a36fce57bdbf525222c0c99544ce692c6715555c0090a26f26ff968ed562582d
 
 - GP runs on your own PC. Speech recognition and his voice run there too: **what you say never leaves your PC.**
 - GP asks its server every hour whether there is a new version.
-- **Sharing laps is your choice.** Only after you click *Join* does GP share your fastest laps with the name you pick, fast laps of opponents without a name, and the height of the track.
-- *Stop sharing* removes everything you sent.
+- **Sharing laps is on by default, without your name.** GP tells you so on screen first, and sends nothing in the first minute unless you click *Fine*. He shares your fastest laps (time, track, car, throttle, brake, steering and line), fast laps of opponents without a name, and the height of the track.
+- **Your name is only shown if you choose one**, for the leaderboard. You can go back to anonymous.
+- **Do not want to share?** Click *Do not share* in that message, or *Stop sharing* later under Analysis › Leaderboard. That removes everything you sent from the server. You then no longer get laps of other GP drivers.
 
 ## Questions and problems
 

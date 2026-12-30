@@ -1,7 +1,7 @@
 <p align="center"><img src="docs/images/hero.png" alt="Jij rijdt, GP doet de rest. Je eigen race-engineer voor Le Mans Ultimate."></p>
 
 <p align="center"><a href="https://github.com/Nickinatorz/gp-race-engineer/releases/latest/download/GP-Setup.exe"><img src="docs/images/download-nl.png" alt="Download GP voor Windows" width="400"></a><br>
-<sub>GP 0.9.2 beta · ongeveer 1 GB · 64-bit</sub></p>
+<sub>GP 0.9.3 beta · ongeveer 1 GB · 64-bit</sub></p>
 
 <p align="center"><a href="README.md">English</a> · <a href="#installeren">Installeren</a> · <a href="#hij-coacht-je-door-elke-bocht">Coaching</a> · <a href="#hij-stelt-je-auto-af">Setup</a> · <a href="#hij-regelt-je-pitstop-en-je-tactiek">Pitstops</a> · <a href="#praat-gewoon-met-hem">Praten met GP</a> · <a href="https://www.paypal.com/donate/?hosted_button_id=BPNRKXN9J9W6U">Doneren</a></p>
 
@@ -76,7 +76,7 @@ GP leert van echte rondes. Kent hij een baan nog niet, dan krijg je eerst nog **
 - **Jou.** Je eigen eerste geldige ronde.
 - **Iemand in je sessie.** GP volgt de andere auto's zolang jij op de server bent. Rijdt iemand in jouw klasse een geldige ronde, dan kan hij die gebruiken.
 - **Je replays.** GP leest de rondes van de rijders tegen wie je hebt geracet.
-- **Andere GP-rijders.** Heb je op *Meedoen* geklikt, dan haalt GP hun snelle rondes vanzelf op.
+- **Andere GP-rijders.** GP haalt hun snelle rondes vanzelf op, zolang delen aanstaat.
 
 **Daarna richt hij zich altijd op de snelste.** Is iemand in je sessie sneller, dan wordt die ronde deel van je voorbeeld en schuiven je rempunten na je ronde mee. GP bewaart die rondes op je pc. Rijd je er later weer, dan helpt hij je vanaf de eerste bocht.
 
@@ -214,7 +214,7 @@ Zet het spel hiervoor op **Borderless**. In Fullscreen en VR werkt het niet, maa
 
 ## Samen sneller
 
-Klik op *Meedoen* als je wilt, en kies een naam. Je krijgt een **ranglijst**, en snelle rondes van andere GP-rijders worden je voorbeeld. Hoe meer mensen met GP rijden, hoe beter hij wordt voor iedereen.
+GP-rijders helpen elkaar. Je krijgt **meteen snelle rondes van andere GP-rijders als voorbeeld**, en jouw snelle rondes helpen hen. Dit staat standaard aan en is anoniem. Wil je in de **ranglijst**? Kies dan een naam. Hoe meer mensen met GP rijden, hoe beter hij wordt voor iedereen.
 
 ## Wat aan jou blijft
 
@@ -240,7 +240,9 @@ Tijdens het installeren heb je ongeveer 3 GB vrije ruimte nodig. Je hoeft verder
 
 - GP draait op je eigen pc. Ook wat je zegt, gaat **nooit van je pc af**.
 - GP vraagt elk uur aan zijn server of er een nieuwe versie is.
-- **Rondes delen kies je zelf.** Pas als je op *Meedoen* klikt, deelt GP jouw snelste rondes met de naam die je kiest, snelle rondes van tegenstanders zonder naam, en de hoogte van de baan. Met *Stoppen met delen* verdwijnt alles wat jij stuurde.
+- **Rondes delen staat standaard aan, zonder je naam.** GP laat dat eerst op je scherm zien en stuurt de eerste minuut niets, tenzij je op *Prima* klikt. Hij deelt je snelste rondes (tijd, baan, auto, gas, rem, stuur en je lijn), snelle rondes van tegenstanders zonder naam, en de hoogte van de baan.
+- **Je naam staat er alleen bij als je er een kiest**, voor de ranglijst. Je kunt altijd terug naar anoniem.
+- **Wil je niet delen?** Klik in die melding op *Niet delen*, of later op *Stoppen met delen* bij Analyse › Ranglijst. Dan verdwijnt alles wat jij stuurde van de server. Je krijgt dan ook geen rondes van andere GP-rijders meer.
 
 ## Vragen en problemen
 
