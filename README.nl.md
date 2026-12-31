@@ -3,7 +3,7 @@
 <p align="center"><a href="https://github.com/Nickinatorz/gp-race-engineer/releases/latest/download/GP-Setup.exe"><img src="docs/images/download-nl.png" alt="Download GP voor Windows" width="400"></a><br>
 <sub>GP 0.9.6 beta · ongeveer 1 GB · 64-bit</sub></p>
 
-<p align="center"><a href="README.md">English</a> · <a href="#installeren">Installeren</a> · <a href="#hij-coacht-je-door-elke-bocht">Coaching</a> · <a href="#hij-stelt-je-auto-af">Setup</a> · <a href="#hij-regelt-je-pitstop-en-je-tactiek">Pitstops</a> · <a href="#praat-gewoon-met-hem">Praten met GP</a> · <a href="https://www.paypal.com/donate/?hosted_button_id=BPNRKXN9J9W6U">Doneren</a></p>
+<p align="center"><a href="https://gpraceengineer.com/nl/"><b>Website: gpraceengineer.com</b></a> · <a href="README.md">English</a> · <a href="#installeren">Installeren</a> · <a href="#hij-coacht-je-door-elke-bocht">Coaching</a> · <a href="#hij-stelt-je-auto-af">Setup</a> · <a href="#hij-regelt-je-pitstop-en-je-tactiek">Pitstops</a> · <a href="#praat-gewoon-met-hem">Praten met GP</a> · <a href="https://www.paypal.com/donate/?hosted_button_id=BPNRKXN9J9W6U">Doneren</a></p>
 
 Een echte coureur rekent zijn benzine niet zelf uit, gokt niet naar zijn setup en vraagt zich niet af waar hij tijd verliest. Daar heeft hij een engineer voor. **Nu heb jij die ook.**
 
