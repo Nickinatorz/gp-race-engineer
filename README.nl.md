@@ -1,7 +1,7 @@
 <p align="center"><img src="docs/images/hero.png" alt="Jij rijdt, GP doet de rest. Je eigen race-engineer voor Le Mans Ultimate."></p>
 
 <p align="center"><a href="https://github.com/Nickinatorz/gp-race-engineer/releases/latest/download/GP-Setup.exe"><img src="docs/images/download-nl.png" alt="Download GP voor Windows" width="400"></a><br>
-<sub>GP 0.9.6 beta · ongeveer 1 GB · 64-bit</sub></p>
+<sub>GP 0.9.7 beta · ongeveer 1 GB · 64-bit</sub></p>
 
 <p align="center"><a href="https://gpraceengineer.com/nl/"><b>Website: gpraceengineer.com</b></a> · <a href="README.md">English</a> · <a href="#installeren">Installeren</a> · <a href="#hij-coacht-je-door-elke-bocht">Coaching</a> · <a href="#hij-stelt-je-auto-af">Setup</a> · <a href="#hij-regelt-je-pitstop-en-je-tactiek">Pitstops</a> · <a href="#praat-gewoon-met-hem">Praten met GP</a> · <a href="https://www.paypal.com/donate/?hosted_button_id=BPNRKXN9J9W6U">Doneren</a></p>
 
@@ -77,7 +77,7 @@ GP leert van echte rondes. Kent hij een baan nog niet, dan krijg je eerst nog **
 - **Jou.** Je eigen eerste geldige ronde.
 - **Iemand in je sessie.** GP volgt de andere auto's zolang jij op de server bent. Rijdt iemand in jouw klasse een geldige ronde, dan kan hij die gebruiken.
 - **Je replays.** GP leest de rondes van de rijders tegen wie je hebt geracet.
-- **Andere GP-rijders.** GP haalt hun snelle rondes vanzelf op, zolang delen aanstaat.
+- **Andere GP-rijders.** GP haalt hun snelle rondes vanzelf op.
 
 **Daarna richt hij zich altijd op de snelste.** Is iemand in je sessie sneller, dan wordt die ronde deel van je voorbeeld en schuiven je rempunten na je ronde mee. GP bewaart die rondes op je pc. Rijd je er later weer, dan helpt hij je vanaf de eerste bocht.
 
@@ -249,9 +249,9 @@ Tijdens het installeren heb je ongeveer 3 GB vrije ruimte nodig. Je hoeft verder
 
 - GP draait op je eigen pc. Ook wat je zegt, gaat **nooit van je pc af**.
 - GP vraagt elk uur aan zijn server of er een nieuwe versie is.
-- **Rondes delen staat standaard aan, zonder je naam.** GP laat dat eerst op je scherm zien en stuurt de eerste minuut niets, tenzij je op *Prima* klikt. Hij deelt je snelste rondes (tijd, baan, auto, gas, rem, stuur en je lijn), snelle rondes van tegenstanders zonder naam, en de hoogte van de baan.
+- **Rondes delen staat standaard aan, zonder je naam.** GP laat dat eerst op je scherm zien en stuurt de eerste minuut niets, tenzij je op *Prima* klikt. Hij deelt je snelste rondes (tijd, baan, auto, gas, rem, stuur en je lijn) en de hoogte van de baan. De snelste rondes van tegenstanders in je sessie gaan voorlopig altijd mee, zonder naam. Dat is tijdelijk, om de database snel te vullen: zo is er op meer banen een goed voorbeeld en heeft een nieuwe gebruiker er meteen iets aan.
 - **Je naam staat er alleen bij als je er een kiest**, voor de ranglijst. Je kunt altijd terug naar anoniem.
-- **Wil je niet delen?** Klik in die melding op *Niet delen*, of later op *Stoppen met delen* bij Analyse › Ranglijst. Dan verdwijnt alles wat jij stuurde van de server. Je krijgt dan ook geen rondes van andere GP-rijders meer.
+- **Wil je je eigen rondes niet delen?** Klik in die melding op *Mijn rondes niet delen*, of later op *Mijn rondes niet meer delen* bij Analyse › Ranglijst. Je rondes en naam gaan dan van de server. Daarna gaat er niets van jezelf meer naar de server, alleen nog de snelste rondes van tegenstanders in je sessie, zonder naam. Je krijgt nog steeds rondes van andere GP-rijders.
 
 ## Vragen en problemen
 
@@ -269,10 +269,8 @@ Dit willen we gaan bouwen. Er zijn nog geen datums, en de volgorde kan nog veran
 
 **Eerst**
 
-- **Lichter voor je pc.** Een zuinige stand voor de overlay en de racelijn, voor minder snelle computers. Hier wordt veel om gevraagd.
 - **Meer talen.** Goede stemmen voor GP en de spotter in het Nederlands, Frans, Duits en Spaans, en de hele app in het Frans, Duits en Spaans. Nu praten GP en de spotter Engels, en is de app er in het Engels en Nederlands.
 - **Een Discord-server** voor vragen, ideeën en nieuws over updates.
-- **Zien hoeveel data er is.** Een pagina die per baan en klasse laat zien hoeveel voorbeeldrondes GP al heeft, en waar jouw rondes het meeste helpen.
 
 **Daarna**
 

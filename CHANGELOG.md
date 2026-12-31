@@ -1,5 +1,23 @@
 # Changelog
 
+## 0.9.7 beta - 31 December 2026
+
+### New features
+
+- Lighter on your PC: drawing the racing line now takes about a third of the computing power, and far less picture data goes to your video card. It works by itself and looks the same.
+- Economy mode for slower PCs: the racing line, boxes and live screen refresh less often. Beeps, voice and measurements stay the same. You find it under Options, Overlay.
+- Track data: a new page under Analysis shows how many reference laps there are per track and class, and where your laps help the most.
+- No data for this track or class yet? GP now tells you, and that he is waiting for a reference lap from a fast driver in the session. He also tells you when he has one.
+- Without a reference, GP uses the first valid lap of another driver right away. Before, he waited until your own lap was finished.
+- Don't want to share your own laps? Then nothing of your own is sent to the server. Only the fastest laps of opponents in your session are sent, without a name.
+- That is temporary, to fill the database with track data as quickly as possible. Good references are there sooner, and new users benefit right away.
+- What's new now shows the changes per version.
+
+### Fixes
+
+- On some PCs with a fresh Windows, GP could not reach the server, so updates and shared laps did not come in.
+- The bell now tells you whether you have the latest version or the server cannot be reached. In that case you get a link to download it yourself.
+
 ## 0.9.6 beta - 31 December 2026
 
 ### New features

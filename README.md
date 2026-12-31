@@ -1,7 +1,7 @@
 <p align="center"><img src="docs/images/hero.png" alt="You drive. GP does the rest. Your own race engineer for Le Mans Ultimate."></p>
 
 <p align="center"><a href="https://github.com/Nickinatorz/gp-race-engineer/releases/latest/download/GP-Setup.exe"><img src="docs/images/download-en.png" alt="Download GP for Windows" width="400"></a><br>
-<sub>GP 0.9.6 beta · about 1 GB · 64-bit</sub></p>
+<sub>GP 0.9.7 beta · about 1 GB · 64-bit</sub></p>
 
 <p align="center"><a href="https://gpraceengineer.com"><b>Website: gpraceengineer.com</b></a> · <a href="README.nl.md">Nederlands</a> · <a href="#install">Install</a> · <a href="#he-coaches-you-through-every-corner">Coaching</a> · <a href="#he-sets-up-your-car">Setup</a> · <a href="#he-runs-your-pit-stop-and-your-strategy">Pit stops</a> · <a href="#just-talk-to-him">Talk to GP</a> · <a href="https://www.paypal.com/donate/?hosted_button_id=BPNRKXN9J9W6U">Donate</a></p>
 
@@ -75,7 +75,7 @@ GP learns from real laps. If he does not know a track yet, there are **no brakin
 - **You.** Your own first valid lap.
 - **Someone in your session.** GP follows the other cars while you are on the server. As soon as a driver in your class finishes a valid lap, he can use it.
 - **Your replays.** GP reads the laps of the drivers you raced against.
-- **Other GP drivers.** GP fetches their fast laps by himself, as long as sharing is on.
+- **Other GP drivers.** GP fetches their fast laps by himself.
 
 **After that he always aims for the fastest.** When someone in your session is faster, that lap becomes part of your example, and your braking points move along after your lap. GP saves those laps on your PC, so the next time you drive there, he can help you from the first corner.
 
@@ -253,7 +253,7 @@ certutil -hashfile GP-Setup.exe SHA256
 The result should be:
 
 ```
-68e3cd08d14f81d4e2b5da5a322966deda721f46349b5de9f592bc0a79545bf5
+e9850e01890bdf2ad9dc5eaed9625125f22fe86aa2eff468e43e0419a1c777e4
 ```
 
 </details>
@@ -262,9 +262,9 @@ The result should be:
 
 - GP runs on your own PC. Speech recognition and his voice run there too: **what you say never leaves your PC.**
 - GP asks its server every hour whether there is a new version.
-- **Sharing laps is on by default, without your name.** GP tells you so on screen first, and sends nothing in the first minute unless you click *Fine*. He shares your fastest laps (time, track, car, throttle, brake, steering and line), fast laps of opponents without a name, and the height of the track.
+- **Sharing laps is on by default, without your name.** GP tells you so on screen first, and sends nothing in the first minute unless you click *Fine*. He shares your fastest laps (time, track, car, throttle, brake, steering and line) and the height of the track. For now, the fastest laps of opponents in your session are always shared, without a name. That is temporary, to fill the database quickly: more tracks then have a good reference, and new users benefit right away.
 - **Your name is only shown if you choose one**, for the leaderboard. You can go back to anonymous.
-- **Do not want to share?** Click *Do not share* in that message, or *Stop sharing* later under Analysis › Leaderboard. That removes everything you sent from the server. You then no longer get laps of other GP drivers.
+- **Do not want to share your own laps?** Click *Do not share my laps* in that message, or *Stop sharing my laps* later under Analysis › Leaderboard. Your laps and name are then removed from the server. After that nothing of your own is sent, only the fastest laps of opponents in your session, without a name. You still get laps of other GP drivers.
 
 ## Questions and problems
 
@@ -312,10 +312,8 @@ This is what we want to build. There are no dates yet, and the order can still c
 
 **First**
 
-- **Lighter on your PC.** An economy mode for the overlay and the racing line, for slower computers. Many of you ask for this.
 - **More languages.** Good voices for GP and the spotter in Dutch, French, German and Spanish, and the whole app in French, German and Spanish. For now GP and the spotter speak English, and the app is in English and Dutch.
 - **A Discord server** for questions, ideas and news about updates.
-- **See how much data there is.** A page that shows, per track and class, how many reference laps GP already has and where your laps help the most.
 
 **After that**
 
