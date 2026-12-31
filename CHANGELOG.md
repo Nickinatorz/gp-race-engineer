@@ -1,5 +1,24 @@
 # Changelog
 
+## 0.9.5 beta - 31 December 2026
+
+### New features
+
+- Multiclass starts: you now hear each class go, like "Hypercar start" and "LMP2 start". "Green, green, green" comes when your own class may race.
+- Start fuel: GP checks whether the fuel is really in the car after you get in, and warns you if it is not.
+- GP tells you before the race when a full tank is not enough, and how much to save.
+- In the garage before the race, GP sets the calculated fuel and new tyres, if the game allows it. You can switch this off.
+- Puncture or heavy damage: GP requests the pit stop right away and fills in the pit menu. Say "cancel the pit stop" if you don't want it. You can switch this off.
+- After a pit request, the racing line leads you to your own pit box and out of the pits again.
+- The picture of your race result now opens in its own window.
+
+### Fixes
+
+- The spotter stays quiet during the formation lap and starts the moment your own class gets the green flag.
+- After a puncture, or a repair at your last stop, GP chooses four new tyres more often instead of two.
+- Your purple sector turns green as soon as someone else is faster.
+- No more radio beeps around the spotter and the countdown.
+
 ## 0.9.4 beta - 30 December 2026
 
 - New voices, with a separate choice for GP and the spotter. You can also set the radio sound and the radio beeps.

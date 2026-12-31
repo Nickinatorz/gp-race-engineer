@@ -1,7 +1,7 @@
 <p align="center"><img src="docs/images/hero.png" alt="Jij rijdt, GP doet de rest. Je eigen race-engineer voor Le Mans Ultimate."></p>
 
 <p align="center"><a href="https://github.com/Nickinatorz/gp-race-engineer/releases/latest/download/GP-Setup.exe"><img src="docs/images/download-nl.png" alt="Download GP voor Windows" width="400"></a><br>
-<sub>GP 0.9.4 beta · ongeveer 1 GB · 64-bit</sub></p>
+<sub>GP 0.9.5 beta · ongeveer 1 GB · 64-bit</sub></p>
 
 <p align="center"><a href="README.md">English</a> · <a href="#installeren">Installeren</a> · <a href="#hij-coacht-je-door-elke-bocht">Coaching</a> · <a href="#hij-stelt-je-auto-af">Setup</a> · <a href="#hij-regelt-je-pitstop-en-je-tactiek">Pitstops</a> · <a href="#praat-gewoon-met-hem">Praten met GP</a> · <a href="https://www.paypal.com/donate/?hosted_button_id=BPNRKXN9J9W6U">Doneren</a></p>
 
@@ -262,6 +262,15 @@ Tijdens het installeren heb je ongeveer 3 GB vrije ruimte nodig. Je hoeft verder
 - **CrewChief erbij?** Sluit het tijdens het rijden, anders praten er twee tegelijk. Staat het op je pc, dan kan GP de stemmen daaruit gebruiken. Ze zitten niet bij GP.
 
 Iets anders? [Vertel wat er gebeurde](https://github.com/Nickinatorz/gp-race-engineer/issues/new/choose).
+
+## Roadmap
+
+**Meer talen.** Hier krijgen we veel vragen over, dus dit staat bovenaan de lijst:
+
+- Goede stemmen voor GP en de spotter in het Nederlands, Frans, Duits en Spaans. Nu praten ze Engels.
+- De hele app in het Frans, Duits en Spaans. Engels en Nederlands zijn er al.
+
+Er is nog geen datum.
 
 ## GP steunen
 
