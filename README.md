@@ -3,14 +3,14 @@
 <p align="center"><a href="https://github.com/Nickinatorz/gp-race-engineer/releases/latest/download/GP-Setup.exe"><img src="docs/images/download-en.png" alt="Download GP for Windows" width="400"></a><br>
 <sub>GP 0.9.7 beta · about 1 GB · 64-bit</sub></p>
 
-<p align="center"><a href="https://gpraceengineer.com"><b>Website: gpraceengineer.com</b></a> · <a href="README.nl.md">Nederlands</a> · <a href="#install">Install</a> · <a href="#he-coaches-you-through-every-corner">Coaching</a> · <a href="#he-sets-up-your-car">Setup</a> · <a href="#he-runs-your-pit-stop-and-your-strategy">Pit stops</a> · <a href="#just-talk-to-him">Talk to GP</a> · <a href="https://www.paypal.com/donate/?hosted_button_id=BPNRKXN9J9W6U">Donate</a></p>
+<p align="center"><a href="https://gpraceengineer.com"><b>Website: gpraceengineer.com</b></a> · <a href="https://discord.gg/pkzNQcxQ6P"><b>Join our Discord</b></a> · <a href="README.nl.md">Nederlands</a> · <a href="#install">Install</a> · <a href="#he-coaches-you-through-every-corner">Coaching</a> · <a href="#he-sets-up-your-car">Setup</a> · <a href="#he-runs-your-pit-stop-and-your-strategy">Pit stops</a> · <a href="#just-talk-to-him">Talk to GP</a> · <a href="https://www.paypal.com/donate/?hosted_button_id=BPNRKXN9J9W6U">Donate</a></p>
 
 A real driver does not work out his own fuel, guess at his own setup or wonder where he loses time. He has an engineer for that. **Now you have one too.**
 
 GP watches everything your car does, compares it with fast laps and tells you out loud what matters, while you drive. He does not wait for you to ask. **And he learns: from the track, from your car, and most of all from you.**
 
 > [!NOTE]
-> **GP is a beta.** Things can still go wrong or change. Found something? [Tell us here](https://github.com/Nickinatorz/gp-race-engineer/issues/new/choose).
+> **GP is a beta.** Things can still go wrong or change. Found something? [Tell us here](https://github.com/Nickinatorz/gp-race-engineer/issues/new/choose) or [on Discord](https://discord.gg/pkzNQcxQ6P).
 
 ## What GP does by himself
 
@@ -304,7 +304,7 @@ Close CrewChief while driving, otherwise two people talk at once. If CrewChief i
 Under Options › GP and your voice you choose the languages he listens to. If you say it again in other words, he remembers it.
 </details>
 
-Something else? [Tell us what happened](https://github.com/Nickinatorz/gp-race-engineer/issues/new/choose).
+Something else? [Ask on Discord](https://discord.gg/pkzNQcxQ6P) or [tell us what happened](https://github.com/Nickinatorz/gp-race-engineer/issues/new/choose).
 
 ## Roadmap
 
@@ -313,7 +313,6 @@ This is what we want to build. There are no dates yet, and the order can still c
 **First**
 
 - **More languages.** Good voices for GP and the spotter in Dutch, French, German and Spanish, and the whole app in French, German and Spanish. For now GP and the spotter speak English, and the app is in English and Dutch.
-- **A Discord server** for questions, ideas and news about updates.
 
 **After that**
 
@@ -327,7 +326,7 @@ This is what we want to build. There are no dates yet, and the order can still c
 
 - **Other sims.** First we make GP really good in Le Mans Ultimate, then we look at other sims.
 
-Missing something? [Tell us your idea](https://github.com/Nickinatorz/gp-race-engineer/issues/new/choose).
+Missing something? Share it [on Discord](https://discord.gg/pkzNQcxQ6P) or [tell us your idea](https://github.com/Nickinatorz/gp-race-engineer/issues/new/choose).
 
 ## Support GP
 
