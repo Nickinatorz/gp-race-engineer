@@ -1,5 +1,20 @@
 # Changelog
 
+## 0.9.6 beta - 31 December 2026
+
+### New features
+
+- Every voice now has a ready-made example, so you hear it right away, also during the tour after installing.
+- If a voice still has to load, the button says so.
+- Multiclass starts: you now also hear the classes that start behind you, for every class you drive.
+- The bell is short now. The full changelog has its own page in the app: What's new.
+
+### Fixes
+
+- The voice could stay silent for minutes after installing, or on a busy PC. Your click now always goes first, and a voice that stops starts again by itself.
+- The backup voice of Windows was missing from the installer. It works again.
+- A long changelog could push the update button off the screen.
+
 ## 0.9.5 beta - 31 December 2026
 
 ### New features

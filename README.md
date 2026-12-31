@@ -1,7 +1,7 @@
 <p align="center"><img src="docs/images/hero.png" alt="You drive. GP does the rest. Your own race engineer for Le Mans Ultimate."></p>
 
 <p align="center"><a href="https://github.com/Nickinatorz/gp-race-engineer/releases/latest/download/GP-Setup.exe"><img src="docs/images/download-en.png" alt="Download GP for Windows" width="400"></a><br>
-<sub>GP 0.9.5 beta · about 1 GB · 64-bit</sub></p>
+<sub>GP 0.9.6 beta · about 1 GB · 64-bit</sub></p>
 
 <p align="center"><a href="README.nl.md">Nederlands</a> · <a href="#install">Install</a> · <a href="#he-coaches-you-through-every-corner">Coaching</a> · <a href="#he-sets-up-your-car">Setup</a> · <a href="#he-runs-your-pit-stop-and-your-strategy">Pit stops</a> · <a href="#just-talk-to-him">Talk to GP</a> · <a href="https://www.paypal.com/donate/?hosted_button_id=BPNRKXN9J9W6U">Donate</a></p>
 
@@ -253,7 +253,7 @@ certutil -hashfile GP-Setup.exe SHA256
 The result should be:
 
 ```
-ac245903eba230ebab7b8c670586ad721647c1d568f67a2ee1ede50142776555
+68e3cd08d14f81d4e2b5da5a322966deda721f46349b5de9f592bc0a79545bf5
 ```
 
 </details>
