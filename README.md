@@ -3,7 +3,7 @@
 <p align="center"><a href="https://github.com/Nickinatorz/gp-race-engineer/releases/latest/download/GP-Setup.exe"><img src="docs/images/download-en.png" alt="Download GP for Windows" width="400"></a><br>
 <sub>GP 0.9.6 beta · about 1 GB · 64-bit</sub></p>
 
-<p align="center"><a href="README.nl.md">Nederlands</a> · <a href="#install">Install</a> · <a href="#he-coaches-you-through-every-corner">Coaching</a> · <a href="#he-sets-up-your-car">Setup</a> · <a href="#he-runs-your-pit-stop-and-your-strategy">Pit stops</a> · <a href="#just-talk-to-him">Talk to GP</a> · <a href="https://www.paypal.com/donate/?hosted_button_id=BPNRKXN9J9W6U">Donate</a></p>
+<p align="center"><a href="https://gpraceengineer.com"><b>Website: gpraceengineer.com</b></a> · <a href="README.nl.md">Nederlands</a> · <a href="#install">Install</a> · <a href="#he-coaches-you-through-every-corner">Coaching</a> · <a href="#he-sets-up-your-car">Setup</a> · <a href="#he-runs-your-pit-stop-and-your-strategy">Pit stops</a> · <a href="#just-talk-to-him">Talk to GP</a> · <a href="https://www.paypal.com/donate/?hosted_button_id=BPNRKXN9J9W6U">Donate</a></p>
 
 A real driver does not work out his own fuel, guess at his own setup or wonder where he loses time. He has an engineer for that. **Now you have one too.**
 
