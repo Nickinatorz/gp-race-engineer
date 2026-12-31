@@ -3,14 +3,14 @@
 <p align="center"><a href="https://github.com/Nickinatorz/gp-race-engineer/releases/latest/download/GP-Setup.exe"><img src="docs/images/download-nl.png" alt="Download GP voor Windows" width="400"></a><br>
 <sub>GP 0.9.7 beta · ongeveer 1 GB · 64-bit</sub></p>
 
-<p align="center"><a href="https://gpraceengineer.com/nl/"><b>Website: gpraceengineer.com</b></a> · <a href="README.md">English</a> · <a href="#installeren">Installeren</a> · <a href="#hij-coacht-je-door-elke-bocht">Coaching</a> · <a href="#hij-stelt-je-auto-af">Setup</a> · <a href="#hij-regelt-je-pitstop-en-je-tactiek">Pitstops</a> · <a href="#praat-gewoon-met-hem">Praten met GP</a> · <a href="https://www.paypal.com/donate/?hosted_button_id=BPNRKXN9J9W6U">Doneren</a></p>
+<p align="center"><a href="https://gpraceengineer.com/nl/"><b>Website: gpraceengineer.com</b></a> · <a href="https://discord.gg/pkzNQcxQ6P"><b>Praat mee op Discord</b></a> · <a href="README.md">English</a> · <a href="#installeren">Installeren</a> · <a href="#hij-coacht-je-door-elke-bocht">Coaching</a> · <a href="#hij-stelt-je-auto-af">Setup</a> · <a href="#hij-regelt-je-pitstop-en-je-tactiek">Pitstops</a> · <a href="#praat-gewoon-met-hem">Praten met GP</a> · <a href="https://www.paypal.com/donate/?hosted_button_id=BPNRKXN9J9W6U">Doneren</a></p>
 
 Een echte coureur rekent zijn benzine niet zelf uit, gokt niet naar zijn setup en vraagt zich niet af waar hij tijd verliest. Daar heeft hij een engineer voor. **Nu heb jij die ook.**
 
 GP ziet alles wat je auto doet, vergelijkt het met snelle rondes en zegt hardop wat telt, terwijl je rijdt. Hij wacht niet tot je iets vraagt. **En hij leert: van de baan, van je auto en vooral van jou.**
 
 > [!NOTE]
-> **GP is een bèta.** Er kan nog iets misgaan of veranderen. Iets gevonden? [Meld het hier](https://github.com/Nickinatorz/gp-race-engineer/issues/new/choose).
+> **GP is een bèta.** Er kan nog iets misgaan of veranderen. Iets gevonden? [Meld het hier](https://github.com/Nickinatorz/gp-race-engineer/issues/new/choose) of [op Discord](https://discord.gg/pkzNQcxQ6P).
 
 GP verstaat Nederlands en Engels en praat zelf Engels. Het scherm kan in allebei.
 
@@ -261,7 +261,7 @@ Tijdens het installeren heb je ongeveer 3 GB vrije ruimte nodig. Je hoeft verder
 - **GP verandert mijn setup niet.** Dat doet hij alleen in training en kwalificatie, in de garage, en niet bij een vaste setup. Hij heeft minstens drie rondes met hetzelfde probleem nodig.
 - **CrewChief erbij?** Sluit het tijdens het rijden, anders praten er twee tegelijk. Staat het op je pc, dan kan GP de stemmen daaruit gebruiken. Ze zitten niet bij GP.
 
-Iets anders? [Vertel wat er gebeurde](https://github.com/Nickinatorz/gp-race-engineer/issues/new/choose).
+Iets anders? [Vraag het op Discord](https://discord.gg/pkzNQcxQ6P) of [vertel wat er gebeurde](https://github.com/Nickinatorz/gp-race-engineer/issues/new/choose).
 
 ## Roadmap
 
@@ -270,7 +270,6 @@ Dit willen we gaan bouwen. Er zijn nog geen datums, en de volgorde kan nog veran
 **Eerst**
 
 - **Meer talen.** Goede stemmen voor GP en de spotter in het Nederlands, Frans, Duits en Spaans, en de hele app in het Frans, Duits en Spaans. Nu praten GP en de spotter Engels, en is de app er in het Engels en Nederlands.
-- **Een Discord-server** voor vragen, ideeën en nieuws over updates.
 
 **Daarna**
 
@@ -284,7 +283,7 @@ Dit willen we gaan bouwen. Er zijn nog geen datums, en de volgorde kan nog veran
 
 - **Andere sims.** Eerst maken we GP echt goed in Le Mans Ultimate, daarna kijken we naar andere sims.
 
-Mis je iets? [Vertel ons je idee](https://github.com/Nickinatorz/gp-race-engineer/issues/new/choose).
+Mis je iets? Deel het [op Discord](https://discord.gg/pkzNQcxQ6P) of [vertel ons je idee](https://github.com/Nickinatorz/gp-race-engineer/issues/new/choose).
 
 ## GP steunen
 
