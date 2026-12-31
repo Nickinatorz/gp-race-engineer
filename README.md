@@ -308,12 +308,28 @@ Something else? [Tell us what happened](https://github.com/Nickinatorz/gp-race-e
 
 ## Roadmap
 
-**More languages.** Many of you ask about this, so it is next on the list:
+This is what we want to build. There are no dates yet, and the order can still change.
 
-- Good voices for GP and the spotter in Dutch, French, German and Spanish. Today they speak English.
-- The whole app in French, German and Spanish. English and Dutch are already there.
+**First**
 
-There is no date yet.
+- **Lighter on your PC.** An economy mode for the overlay and the racing line, for slower computers. Many of you ask for this.
+- **More languages.** Good voices for GP and the spotter in Dutch, French, German and Spanish, and the whole app in French, German and Spanish. For now GP and the spotter speak English, and the app is in English and Dutch.
+- **A Discord server** for questions, ideas and news about updates.
+- **See how much data there is.** A page that shows, per track and class, how many reference laps GP already has and where your laps help the most.
+
+**After that**
+
+- **Learn from each other's setups.** Only if you agree: setup changes that really helped are shared without your name, so GP knows what works for your car on that track.
+- **Long races with several drivers.** A stint plan with fuel and tyres per driver, and a handover at every driver change.
+- **Weekly challenge.** One track and one car every week, with its own leaderboard.
+- **Watch along as a coach.** A friend or teammate follows your live screen through a link.
+- **Your lap as a video.** You against your ghost in a short clip, ready to share.
+
+**Later**
+
+- **Other sims.** First we make GP really good in Le Mans Ultimate, then we look at other sims.
+
+Missing something? [Tell us your idea](https://github.com/Nickinatorz/gp-race-engineer/issues/new/choose).
 
 ## Support GP
 
