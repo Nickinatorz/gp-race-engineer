@@ -1,16 +1,16 @@
 <p align="center"><img src="docs/images/hero.png" alt="You drive. GP does the rest. Your own race engineer for Le Mans Ultimate."></p>
 
 <p align="center"><a href="https://github.com/Nickinatorz/gp-race-engineer/releases/latest/download/GP-Setup.exe"><img src="docs/images/download-en.png" alt="Download GP for Windows" width="400"></a><br>
-<sub>GP 0.9.7 beta · about 1 GB · 64-bit</sub></p>
+<sub>GP 0.9.8 beta · about 1 GB · 64-bit</sub></p>
 
-<p align="center"><a href="https://gpraceengineer.com"><b>Website: gpraceengineer.com</b></a> · <a href="https://discord.gg/pkzNQcxQ6P"><b>Join our Discord</b></a> · <a href="README.nl.md">Nederlands</a> · <a href="#install">Install</a> · <a href="#he-coaches-you-through-every-corner">Coaching</a> · <a href="#he-sets-up-your-car">Setup</a> · <a href="#he-runs-your-pit-stop-and-your-strategy">Pit stops</a> · <a href="#just-talk-to-him">Talk to GP</a> · <a href="https://www.paypal.com/donate/?hosted_button_id=BPNRKXN9J9W6U">Donate</a></p>
+<p align="center"><a href="https://gpraceengineer.com"><b>Website: gpraceengineer.com</b></a> · <a href="https://discord.gg/cbfCE4XCHq"><b>Join our Discord</b></a> · <a href="README.nl.md">Nederlands</a> · <a href="#install">Install</a> · <a href="#he-coaches-you-through-every-corner">Coaching</a> · <a href="#he-sets-up-your-car">Setup</a> · <a href="#he-runs-your-pit-stop-and-your-strategy">Pit stops</a> · <a href="#just-talk-to-him">Talk to GP</a> · <a href="https://www.paypal.com/donate/?hosted_button_id=BPNRKXN9J9W6U">Donate</a></p>
 
 A real driver does not work out his own fuel, guess at his own setup or wonder where he loses time. He has an engineer for that. **Now you have one too.**
 
 GP watches everything your car does, compares it with fast laps and tells you out loud what matters, while you drive. He does not wait for you to ask. **And he learns: from the track, from your car, and most of all from you.**
 
 > [!NOTE]
-> **GP is a beta.** Things can still go wrong or change. Found something? [Tell us here](https://github.com/Nickinatorz/gp-race-engineer/issues/new/choose) or [on Discord](https://discord.gg/pkzNQcxQ6P).
+> **GP is a beta.** Things can still go wrong or change. Found something? [Tell us here](https://github.com/Nickinatorz/gp-race-engineer/issues/new/choose) or [on Discord](https://discord.gg/cbfCE4XCHq).
 
 ## What GP does by himself
 
@@ -163,7 +163,7 @@ Too much talk? Choose little, normal or a lot. Or just say "be quiet".
 
 ## Just talk to him
 
-Say **"GP"** or press a button on your wheel. He understands English and Dutch, answers out loud in English, and remembers what you were talking about.
+Say **"GP"** or press a button on your wheel. He understands and speaks English, Dutch, German, French and Spanish, and remembers what you were talking about.
 
 | You say | GP |
 | --- | --- |
@@ -178,7 +178,7 @@ Say **"GP"** or press a button on your wheel. He understands English and Dutch, 
 
 That is only a small part. The **Phrases** page in GP shows more than 200 things you can say, and you can add your own.
 
-**Choose how he sounds.** GP and the spotter can each have their own voice, with or without radio sound and radio beeps. You also choose which speakers or headset he uses.
+**Choose how he sounds.** The spoken language is separate from the language on screen: an English screen with a German voice, for example. GP and the spotter can each have their own voice, with or without radio sound and radio beeps. You also choose which speakers or headset he uses.
 
 Does he not understand you? Say it in other words, and **he learns your words too**.
 
@@ -223,6 +223,10 @@ Set the game to **Borderless** for this. It does not work in Fullscreen or VR, b
 
 GP drivers help each other. You get **fast laps of other GP drivers as your example right away**, and your fast laps help them. This is on by default and anonymous. Want to be on the **leaderboard**? Pick a name. The more people drive with GP, the better he gets for everyone.
 
+### Weekly challenge
+
+One track and one car every week, with its own leaderboard. Every valid lap on a dry track counts, in practice, qualifying and races. Ask GP: "How am I doing in the weekly challenge?"
+
 ## What stays with you
 
 - GP never drives. You steer, brake and accelerate.
@@ -253,7 +257,7 @@ certutil -hashfile GP-Setup.exe SHA256
 The result should be:
 
 ```
-e9850e01890bdf2ad9dc5eaed9625125f22fe86aa2eff468e43e0419a1c777e4
+85333cb0b1926048f3275fc533469e6e6a8a935c54a3cc3c64b380f8ff68466c
 ```
 
 </details>
@@ -263,7 +267,7 @@ e9850e01890bdf2ad9dc5eaed9625125f22fe86aa2eff468e43e0419a1c777e4
 - GP runs on your own PC. Speech recognition and his voice run there too: **what you say never leaves your PC.**
 - GP asks its server every hour whether there is a new version.
 - **Sharing laps is on by default, without your name.** GP tells you so on screen first, and sends nothing in the first minute unless you click *Fine*. He shares your fastest laps (time, track, car, throttle, brake, steering and line) and the height of the track. For now, the fastest laps of opponents in your session are always shared, without a name. That is temporary, to fill the database quickly: more tracks then have a good reference, and new users benefit right away.
-- **Your name is only shown if you choose one**, for the leaderboard. You can go back to anonymous.
+- **Your name is only shown if you choose one**, for the leaderboard and the weekly challenge. With a name, your best time of the week is sent for the challenge too. You can go back to anonymous.
 - **Do not want to share your own laps?** Click *Do not share my laps* in that message, or *Stop sharing my laps* later under Analysis › Leaderboard. Your laps and name are then removed from the server. After that nothing of your own is sent, only the fastest laps of opponents in your session, without a name. You still get laps of other GP drivers.
 
 ## Questions and problems
@@ -304,7 +308,7 @@ Close CrewChief while driving, otherwise two people talk at once. If CrewChief i
 Under Options › GP and your voice you choose the languages he listens to. If you say it again in other words, he remembers it.
 </details>
 
-Something else? [Ask on Discord](https://discord.gg/pkzNQcxQ6P) or [tell us what happened](https://github.com/Nickinatorz/gp-race-engineer/issues/new/choose).
+Something else? [Ask on Discord](https://discord.gg/cbfCE4XCHq) or [tell us what happened](https://github.com/Nickinatorz/gp-race-engineer/issues/new/choose).
 
 ## Roadmap
 
@@ -312,13 +316,8 @@ This is what we want to build. There are no dates yet, and the order can still c
 
 **First**
 
-- **More languages.** Good voices for GP and the spotter in Dutch, French, German and Spanish, and the whole app in French, German and Spanish. For now GP and the spotter speak English, and the app is in English and Dutch.
-
-**After that**
-
 - **Learn from each other's setups.** Only if you agree: setup changes that really helped are shared without your name, so GP knows what works for your car on that track.
 - **Long races with several drivers.** A stint plan with fuel and tyres per driver, and a handover at every driver change.
-- **Weekly challenge.** One track and one car every week, with its own leaderboard.
 - **Watch along as a coach.** A friend or teammate follows your live screen through a link.
 - **Your lap as a video.** You against your ghost in a short clip, ready to share.
 
@@ -326,7 +325,7 @@ This is what we want to build. There are no dates yet, and the order can still c
 
 - **Other sims.** First we make GP really good in Le Mans Ultimate, then we look at other sims.
 
-Missing something? Share it [on Discord](https://discord.gg/pkzNQcxQ6P) or [tell us your idea](https://github.com/Nickinatorz/gp-race-engineer/issues/new/choose).
+Missing something? Share it [on Discord](https://discord.gg/cbfCE4XCHq) or [tell us your idea](https://github.com/Nickinatorz/gp-race-engineer/issues/new/choose).
 
 ## Support GP
 

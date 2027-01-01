@@ -1,5 +1,25 @@
 # Changelog
 
+## Update V0.9.8 - Box, box, por favor!
+
+1 January 2027
+
+### New features
+
+- The whole app is now available in German, French and Spanish, alongside English and Dutch.
+- GP and the spotter now also speak Dutch, German, French and Spanish.
+- Talk to GP in your own language: German, French and Spanish work too. He automatically listens for the language you've chosen.
+- Spoken language is separate from screen language. Pick an English screen with a German voice, for example. You only see the voices for the language you pick.
+- Please note: the translations were made by AI. Some may be too literal or miss the context. If something is wrong, please let me know.
+- Weekly challenge: one track and one car every week, with its own leaderboard. Every valid lap on a dry track counts, in practice, qualifying and races. You'll find it under Analysis. Pick a name on the Leaderboard page to appear in the standings.
+- Ask GP about the challenge, for example: how am I doing in the weekly challenge? When you drive the challenge, GP mentions it once per session, and after that only when you move up a place.
+- Discord button in the app.
+
+### Fixes
+
+- A few of GP's English messages were still half Dutch.
+- The explanation on the Review page was still partly Dutch in the English app.
+
 ## 0.9.7 beta - 31 December 2026
 
 ### New features

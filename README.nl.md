@@ -1,18 +1,18 @@
 <p align="center"><img src="docs/images/hero.png" alt="Jij rijdt, GP doet de rest. Je eigen race-engineer voor Le Mans Ultimate."></p>
 
 <p align="center"><a href="https://github.com/Nickinatorz/gp-race-engineer/releases/latest/download/GP-Setup.exe"><img src="docs/images/download-nl.png" alt="Download GP voor Windows" width="400"></a><br>
-<sub>GP 0.9.7 beta · ongeveer 1 GB · 64-bit</sub></p>
+<sub>GP 0.9.8 beta · ongeveer 1 GB · 64-bit</sub></p>
 
-<p align="center"><a href="https://gpraceengineer.com/nl/"><b>Website: gpraceengineer.com</b></a> · <a href="https://discord.gg/pkzNQcxQ6P"><b>Praat mee op Discord</b></a> · <a href="README.md">English</a> · <a href="#installeren">Installeren</a> · <a href="#hij-coacht-je-door-elke-bocht">Coaching</a> · <a href="#hij-stelt-je-auto-af">Setup</a> · <a href="#hij-regelt-je-pitstop-en-je-tactiek">Pitstops</a> · <a href="#praat-gewoon-met-hem">Praten met GP</a> · <a href="https://www.paypal.com/donate/?hosted_button_id=BPNRKXN9J9W6U">Doneren</a></p>
+<p align="center"><a href="https://gpraceengineer.com/nl/"><b>Website: gpraceengineer.com</b></a> · <a href="https://discord.gg/cbfCE4XCHq"><b>Praat mee op Discord</b></a> · <a href="README.md">English</a> · <a href="#installeren">Installeren</a> · <a href="#hij-coacht-je-door-elke-bocht">Coaching</a> · <a href="#hij-stelt-je-auto-af">Setup</a> · <a href="#hij-regelt-je-pitstop-en-je-tactiek">Pitstops</a> · <a href="#praat-gewoon-met-hem">Praten met GP</a> · <a href="https://www.paypal.com/donate/?hosted_button_id=BPNRKXN9J9W6U">Doneren</a></p>
 
 Een echte coureur rekent zijn benzine niet zelf uit, gokt niet naar zijn setup en vraagt zich niet af waar hij tijd verliest. Daar heeft hij een engineer voor. **Nu heb jij die ook.**
 
 GP ziet alles wat je auto doet, vergelijkt het met snelle rondes en zegt hardop wat telt, terwijl je rijdt. Hij wacht niet tot je iets vraagt. **En hij leert: van de baan, van je auto en vooral van jou.**
 
 > [!NOTE]
-> **GP is een bèta.** Er kan nog iets misgaan of veranderen. Iets gevonden? [Meld het hier](https://github.com/Nickinatorz/gp-race-engineer/issues/new/choose) of [op Discord](https://discord.gg/pkzNQcxQ6P).
+> **GP is een bèta.** Er kan nog iets misgaan of veranderen. Iets gevonden? [Meld het hier](https://github.com/Nickinatorz/gp-race-engineer/issues/new/choose) of [op Discord](https://discord.gg/cbfCE4XCHq).
 
-GP verstaat Nederlands en Engels en praat zelf Engels. Het scherm kan in allebei.
+GP verstaat en spreekt Nederlands, Engels, Duits, Frans en Spaans. Ook het scherm kan in al die talen, en je kiest de twee los van elkaar.
 
 ## Wat GP uit zichzelf doet
 
@@ -225,6 +225,10 @@ Zet het spel hiervoor op **Borderless**. In Fullscreen en VR werkt het niet, maa
 
 GP-rijders helpen elkaar. Je krijgt **meteen snelle rondes van andere GP-rijders als voorbeeld**, en jouw snelle rondes helpen hen. Dit staat standaard aan en is anoniem. Wil je in de **ranglijst**? Kies dan een naam. Hoe meer mensen met GP rijden, hoe beter hij wordt voor iedereen.
 
+### Weekuitdaging
+
+Elke week één baan en één auto, met een eigen ranglijst. Elke geldige ronde op een droge baan telt, in training, kwalificatie en race. Vraag het aan GP: "Hoe sta ik in de weekuitdaging?"
+
 ## Wat aan jou blijft
 
 - GP rijdt nooit. Jij stuurt, remt en geeft gas.
@@ -250,7 +254,7 @@ Tijdens het installeren heb je ongeveer 3 GB vrije ruimte nodig. Je hoeft verder
 - GP draait op je eigen pc. Ook wat je zegt, gaat **nooit van je pc af**.
 - GP vraagt elk uur aan zijn server of er een nieuwe versie is.
 - **Rondes delen staat standaard aan, zonder je naam.** GP laat dat eerst op je scherm zien en stuurt de eerste minuut niets, tenzij je op *Prima* klikt. Hij deelt je snelste rondes (tijd, baan, auto, gas, rem, stuur en je lijn) en de hoogte van de baan. De snelste rondes van tegenstanders in je sessie gaan voorlopig altijd mee, zonder naam. Dat is tijdelijk, om de database snel te vullen: zo is er op meer banen een goed voorbeeld en heeft een nieuwe gebruiker er meteen iets aan.
-- **Je naam staat er alleen bij als je er een kiest**, voor de ranglijst. Je kunt altijd terug naar anoniem.
+- **Je naam staat er alleen bij als je er een kiest**, voor de ranglijst en de weekuitdaging. Met een naam gaat ook je beste tijd van de week mee voor de uitdaging. Je kunt altijd terug naar anoniem.
 - **Wil je je eigen rondes niet delen?** Klik in die melding op *Mijn rondes niet delen*, of later op *Mijn rondes niet meer delen* bij Analyse › Ranglijst. Je rondes en naam gaan dan van de server. Daarna gaat er niets van jezelf meer naar de server, alleen nog de snelste rondes van tegenstanders in je sessie, zonder naam. Je krijgt nog steeds rondes van andere GP-rijders.
 
 ## Vragen en problemen
@@ -261,7 +265,7 @@ Tijdens het installeren heb je ongeveer 3 GB vrije ruimte nodig. Je hoeft verder
 - **GP verandert mijn setup niet.** Dat doet hij alleen in training en kwalificatie, in de garage, en niet bij een vaste setup. Hij heeft minstens drie rondes met hetzelfde probleem nodig.
 - **CrewChief erbij?** Sluit het tijdens het rijden, anders praten er twee tegelijk. Staat het op je pc, dan kan GP de stemmen daaruit gebruiken. Ze zitten niet bij GP.
 
-Iets anders? [Vraag het op Discord](https://discord.gg/pkzNQcxQ6P) of [vertel wat er gebeurde](https://github.com/Nickinatorz/gp-race-engineer/issues/new/choose).
+Iets anders? [Vraag het op Discord](https://discord.gg/cbfCE4XCHq) of [vertel wat er gebeurde](https://github.com/Nickinatorz/gp-race-engineer/issues/new/choose).
 
 ## Roadmap
 
@@ -269,13 +273,8 @@ Dit willen we gaan bouwen. Er zijn nog geen datums, en de volgorde kan nog veran
 
 **Eerst**
 
-- **Meer talen.** Goede stemmen voor GP en de spotter in het Nederlands, Frans, Duits en Spaans, en de hele app in het Frans, Duits en Spaans. Nu praten GP en de spotter Engels, en is de app er in het Engels en Nederlands.
-
-**Daarna**
-
 - **Leren van elkaars setups.** Alleen als jij dat goedvindt: aanpassingen die echt hielpen worden zonder je naam gedeeld, zodat GP weet wat werkt voor jouw auto op die baan.
 - **Lange races met meerdere rijders.** Een stintplan met brandstof en banden per rijder, en een overdracht bij elke rijderswissel.
-- **Weekuitdaging.** Elke week één baan en één auto, met een eigen ranglijst.
 - **Meekijken als coach.** Een vriend of teamgenoot volgt je livescherm via een link.
 - **Je ronde als filmpje.** Jij tegen je ghost in een korte video, klaar om te delen.
 
@@ -283,7 +282,7 @@ Dit willen we gaan bouwen. Er zijn nog geen datums, en de volgorde kan nog veran
 
 - **Andere sims.** Eerst maken we GP echt goed in Le Mans Ultimate, daarna kijken we naar andere sims.
 
-Mis je iets? Deel het [op Discord](https://discord.gg/pkzNQcxQ6P) of [vertel ons je idee](https://github.com/Nickinatorz/gp-race-engineer/issues/new/choose).
+Mis je iets? Deel het [op Discord](https://discord.gg/cbfCE4XCHq) of [vertel ons je idee](https://github.com/Nickinatorz/gp-race-engineer/issues/new/choose).
 
 ## GP steunen
 
