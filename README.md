@@ -21,7 +21,7 @@ GP watches everything your car does, compares it with fast laps and tells you ou
 | ⏱️ Are new tyres worth it? | Measures the wear of every wheel and what it costs per lap. New tyres only go on when they gain more time than they take, or when they have to. |
 | 💥 You have damage in a race | Measures what it costs you per lap and does the maths: **repair, or keep driving.** |
 | ⛽ Saving fuel would skip a stop | Works out if it is faster, then tells you in every corner when to lift. |
-| 🎯 You overshoot a corner | **Moves your braking point** for the next lap, and moves it back when you get it right. |
+| 🎯 You overshoot a corner | **Lets you brake earlier** on the next lap, and a little later again when you get it right. |
 | 🎓 You know a corner by heart | Takes the beeps away there in practice, so you really drive it yourself. |
 | ⚔️ You are stuck behind someone | Finds the corner where you get closest, and tells you where to attack. |
 | 🚫 Your lap is invalid | Tells you where you left the track and on which side, and warns you there on the next laps. |
@@ -38,7 +38,7 @@ This is the heart of GP. Not a list of tips after your session, but help **at th
 
 **And then he adapts to you.** After every corner he looks at your brake, throttle, steering, line and grip:
 
-- **Your own braking points.** Too fast into the corner? The point comes forward. Going well? It moves back towards the fast lap, step by step. Cold tyres and a slipstream count too.
+- **Your own braking points.** Too fast into the corner? Next lap GP lets you brake earlier. Going well? Then a little later each time, towards the fast lap. Cold tyres and a slipstream count too.
 - **The right gear.** Only when another gear is proven faster than the one you use now.
 - **Your line.** "Lesmo 1: get 1 metre closer to the apex." Only when you do it nearly every lap and it costs time.
 - **Your hands and feet.** Where you turn in, how calmly you steer, how hard you brake, and whether you lift where you do not have to.

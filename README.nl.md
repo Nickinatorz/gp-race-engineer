@@ -23,7 +23,7 @@ GP verstaat en spreekt Nederlands, Engels, Duits, Frans en Spaans. Ook het scher
 | ⏱️ Zijn nieuwe banden het waard? | Meet per wiel de slijtage en wat die per ronde kost. Nieuwe banden komen er alleen op als ze meer tijd opleveren dan ze kosten, of als het moet. |
 | 💥 Je hebt schade in een race | Meet wat die je per ronde kost en rekent het uit: **repareren of doorrijden.** |
 | ⛽ Sparen scheelt een stop | Rekent uit of dat sneller is en zegt dan per bocht wanneer je van het gas gaat. |
-| 🎯 Je schiet een bocht door | **Verschuift je rempunt** voor de volgende ronde, en schuift het terug als het goed gaat. |
+| 🎯 Je schiet een bocht door | **Laat je eerder remmen** in de volgende ronde, en weer iets later als het goed gaat. |
 | 🎓 Je kent een bocht uit je hoofd | Haalt daar in de training de piepjes weg, zodat je hem echt zelf rijdt. |
 | ⚔️ Je zit vast achter iemand | Zoekt de bocht waar je het dichtst bij komt en zegt waar je kunt aanvallen. |
 | 🚫 Je ronde is ongeldig | Zegt waar je van de baan ging en aan welke kant, en waarschuwt je daar de volgende rondes. |
@@ -32,7 +32,7 @@ Alles is apart uit te zetten. Jij hebt altijd het laatste woord.
 
 ## Hij coacht je door elke bocht
 
-![Eén bocht met GP: de versnelling, het aftellen, de remtoon, insturen, de binnenkant, en wat GP leert voor de volgende ronde](docs/images/corner.png)
+![Eén bocht met GP: de versnelling, het aftellen, de remtoon, insturen, de binnenkant, en wat GP leert voor de volgende ronde](docs/images/corner-nl.png)
 
 Dit is het hart van GP. Geen lijst tips na afloop, maar hulp **precies op de plek waar je die nodig hebt**, elke ronde weer.
 
@@ -40,7 +40,7 @@ Dit is het hart van GP. Geen lijst tips na afloop, maar hulp **precies op de ple
 
 **En dan past hij zich aan jou aan.** Na elke bocht kijkt hij naar je rem, gas, stuur, lijn en grip:
 
-- **Je eigen rempunten.** Te hard de bocht in? Dan komt het punt naar voren. Gaat het goed? Dan schuift het in stapjes terug naar de snelle ronde. Koude banden en slipstream tellen ook mee.
+- **Je eigen rempunten.** Te hard de bocht in? Dan laat GP je de volgende ronde eerder remmen. Gaat het goed? Dan steeds iets later, richting de snelle ronde. Koude banden en slipstream tellen ook mee.
 - **De goede versnelling.** Alleen als een andere aantoonbaar sneller is dan die jij nu gebruikt.
 - **Je lijn.** "Lesmo 1: get 1 metre closer to the apex." Alleen als je het bijna elke ronde zo doet en het tijd kost.
 - **Je handen en voeten.** Waar je instuurt, hoe rustig je stuurt, hoe hard je remt en of je van het gas gaat waar dat niet hoeft.
