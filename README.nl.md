@@ -1,9 +1,9 @@
 <p align="center"><img src="docs/images/hero.png" alt="Jij rijdt, GP doet de rest. Je eigen race-engineer voor Le Mans Ultimate."></p>
 
 <p align="center"><a href="https://github.com/Nickinatorz/gp-race-engineer/releases/latest/download/GP-Setup.exe"><img src="docs/images/download-nl.png" alt="Download GP voor Windows" width="400"></a><br>
-<sub>GP 0.9.8 beta · ongeveer 1 GB · 64-bit</sub></p>
+<sub>GP 0.9.9 beta · ongeveer 1 GB · 64-bit</sub></p>
 
-<p align="center"><a href="https://gpraceengineer.com/nl/"><b>Website: gpraceengineer.com</b></a> · <a href="https://discord.gg/cbfCE4XCHq"><b>Praat mee op Discord</b></a> · <a href="README.md">English</a> · <a href="#installeren">Installeren</a> · <a href="#hij-coacht-je-door-elke-bocht">Coaching</a> · <a href="#hij-stelt-je-auto-af">Setup</a> · <a href="#hij-regelt-je-pitstop-en-je-tactiek">Pitstops</a> · <a href="#praat-gewoon-met-hem">Praten met GP</a> · <a href="https://www.paypal.com/donate/?hosted_button_id=BPNRKXN9J9W6U">Doneren</a></p>
+<p align="center"><a href="https://gpraceengineer.com/nl/"><b>Website: gpraceengineer.com</b></a> · <a href="https://discord.gg/cbfCE4XCHq"><b>Praat mee op Discord</b></a> · <a href="README.md">English</a> · <a href="#installeren">Installeren</a> · <a href="#hij-coacht-je-door-elke-bocht">Coaching</a> · <a href="#hij-stelt-je-auto-af">Setup</a> · <a href="#hij-regelt-je-pitstop-en-je-tactiek">Pitstops</a> · <a href="#je-eigen-racedashboard">Dashboards</a> · <a href="#praat-gewoon-met-hem">Praten met GP</a> · <a href="https://www.paypal.com/donate/?hosted_button_id=BPNRKXN9J9W6U">Doneren</a></p>
 
 Een echte coureur rekent zijn benzine niet zelf uit, gokt niet naar zijn setup en vraagt zich niet af waar hij tijd verliest. Daar heeft hij een engineer voor. **Nu heb jij die ook.**
 
@@ -163,6 +163,23 @@ Wil je iets anders? Zeg "geen nieuwe banden", "alleen voorbanden", "tank 20 lite
 
 Praat hij te veel? Kies weinig, normaal of veel. Of zeg gewoon "wees stil".
 
+## Je eigen racedashboard
+
+![Dashboards op een tablet en twee telefoons: Rijder en Engineer, aftellen in geel en remmen in rood](docs/images/dashboards.png)
+
+Zet je **telefoon, tablet of tweede scherm** naast je stuur. Open Opties › Dashboard, scan de QR-code en het werkt, zonder iets te installeren. Je telefoon moet wel op dezelfde wifi zitten als je pc.
+
+- **Zes kant-en-klare dashboards:** Rijder, Racewheel, Rally, Rustig, Engineer en Klassement. Veeg van de een naar de ander, en elk scherm onthoudt het zijne.
+- **Aftellen en remmen:** het hele scherm telt af naar je rempunt en verkleurt als je moet remmen. Je kiest zelf de kleuren.
+- **De volgende bocht:** richting, afstand, versnelling en hoe ver je stuurt, zoals de notities van een bijrijder.
+- **Alle auto's op de baan:** positie, gaten, sectortijden, laatste en beste ronde en pitstops. Handig voor een vriend die jouw engineer wil zijn.
+
+### Bouw hem zelf
+
+![Een dashboard bouwen: blokken met een hoekje om ze groter of kleiner te maken](docs/images/builder.png)
+
+Kies uit 37 blokken, zet ze waar je wilt en maak ze groter of kleiner. Je kunt tot 20 dashboards bewaren.
+
 ## Praat gewoon met hem
 
 Zeg **"GP"** of druk op een knop op je stuur. Hij antwoordt hardop en onthoudt waar jullie het over hadden.
@@ -180,7 +197,7 @@ Zeg **"GP"** of druk op een knop op je stuur. Hij antwoordt hardop en onthoudt w
 
 Dat is maar een klein deel. Op de pagina **Vragen** in GP staan meer dan 200 dingen die je kunt zeggen, en je kunt er zelf zinnen bij zetten.
 
-**Kies hoe hij klinkt.** GP en de spotter kunnen elk een eigen stem krijgen, met of zonder radiogeluid en piepjes. Ook kies je via welke luidspreker of headset hij praat.
+**Kies hoe hij klinkt.** GP en de spotter kunnen elk een eigen stem krijgen, met of zonder radiogeluid en piepjes. Ook kies je via welke luidspreker of headset hij praat. Is je motor te hard? Het volume gaat tot **200%**, of zeg gewoon "praat harder".
 
 Snapt hij je niet? Zeg het in andere woorden, en **hij leert jouw woorden ook**.
 
@@ -259,7 +276,7 @@ Tijdens het installeren heb je ongeveer 3 GB vrije ruimte nodig. Je hoeft verder
 
 ## Vragen en problemen
 
-- **Ik hoor niets.** Kijk naar het luidsprekertje bovenin GP en naar Opties › Geluid.
+- **Ik hoor niets.** Kijk naar het luidsprekertje bovenin GP en naar Opties › Geluid. Overstemt je motor hem, zet het volume dan boven 100%.
 - **Ik krijg geen rempunten of tips op deze baan.** Waarschijnlijk heeft GP nog geen voorbeeldronde voor deze baan en klasse. Rijd één geldige ronde, of wacht tot iemand in je sessie dat doet. Lees ook [Nieuwe baan of auto](#nieuwe-baan-of-auto-gp-heeft-eerst-een-voorbeeldronde-nodig).
 - **De overlay verschijnt niet.** Zet het spel op Borderless en de overlay aan bij Opties › Overlay.
 - **GP verandert mijn setup niet.** Dat doet hij alleen in training en kwalificatie, in de garage, en niet bij een vaste setup. Hij heeft minstens drie rondes met hetzelfde probleem nodig.

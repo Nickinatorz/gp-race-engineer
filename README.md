@@ -1,9 +1,9 @@
 <p align="center"><img src="docs/images/hero.png" alt="You drive. GP does the rest. Your own race engineer for Le Mans Ultimate."></p>
 
 <p align="center"><a href="https://github.com/Nickinatorz/gp-race-engineer/releases/latest/download/GP-Setup.exe"><img src="docs/images/download-en.png" alt="Download GP for Windows" width="400"></a><br>
-<sub>GP 0.9.8 beta · about 1 GB · 64-bit</sub></p>
+<sub>GP 0.9.9 beta · about 1 GB · 64-bit</sub></p>
 
-<p align="center"><a href="https://gpraceengineer.com"><b>Website: gpraceengineer.com</b></a> · <a href="https://discord.gg/cbfCE4XCHq"><b>Join our Discord</b></a> · <a href="README.nl.md">Nederlands</a> · <a href="#install">Install</a> · <a href="#he-coaches-you-through-every-corner">Coaching</a> · <a href="#he-sets-up-your-car">Setup</a> · <a href="#he-runs-your-pit-stop-and-your-strategy">Pit stops</a> · <a href="#just-talk-to-him">Talk to GP</a> · <a href="https://www.paypal.com/donate/?hosted_button_id=BPNRKXN9J9W6U">Donate</a></p>
+<p align="center"><a href="https://gpraceengineer.com"><b>Website: gpraceengineer.com</b></a> · <a href="https://discord.gg/cbfCE4XCHq"><b>Join our Discord</b></a> · <a href="README.nl.md">Nederlands</a> · <a href="#install">Install</a> · <a href="#he-coaches-you-through-every-corner">Coaching</a> · <a href="#he-sets-up-your-car">Setup</a> · <a href="#he-runs-your-pit-stop-and-your-strategy">Pit stops</a> · <a href="#your-own-race-dashboard">Dashboards</a> · <a href="#just-talk-to-him">Talk to GP</a> · <a href="https://www.paypal.com/donate/?hosted_button_id=BPNRKXN9J9W6U">Donate</a></p>
 
 A real driver does not work out his own fuel, guess at his own setup or wonder where he loses time. He has an engineer for that. **Now you have one too.**
 
@@ -161,6 +161,23 @@ Want something else? Say "no new tyres", "only fronts", "add twenty litres" or "
 
 Too much talk? Choose little, normal or a lot. Or just say "be quiet".
 
+## Your own race dashboard
+
+![Dashboards on a tablet and two phones: the Driver and Engineer dashboards, the countdown in yellow and braking in red](docs/images/dashboards.png)
+
+Put your **phone, tablet or second screen** next to your wheel. Open Options › Dashboard, scan the QR code and it runs, with nothing to install. Your phone only has to be on the same Wi-Fi as your PC.
+
+- **Six ready-made dashboards:** Driver, Race wheel, Rally, Calm, Engineer and Standings. Swipe from one to the next, and every screen remembers its own.
+- **Countdown and braking:** the whole screen counts you down to your braking point and changes colour when you have to brake. You pick the colours.
+- **The corner ahead:** direction, distance, gear and how far to steer, like a co-driver's notes.
+- **Every car on track:** position, gaps, sector times, last and best lap, and pit stops. Handy for a friend who wants to be your engineer.
+
+### Build it yourself
+
+![Building a dashboard: blocks with a corner to make them bigger or smaller](docs/images/builder.png)
+
+Choose from 37 blocks, put them where you want and make them bigger or smaller. You can save up to 20 dashboards.
+
 ## Just talk to him
 
 Say **"GP"** or press a button on your wheel. He understands and speaks English, Dutch, German, French and Spanish, and remembers what you were talking about.
@@ -178,7 +195,7 @@ Say **"GP"** or press a button on your wheel. He understands and speaks English,
 
 That is only a small part. The **Phrases** page in GP shows more than 200 things you can say, and you can add your own.
 
-**Choose how he sounds.** The spoken language is separate from the language on screen: an English screen with a German voice, for example. GP and the spotter can each have their own voice, with or without radio sound and radio beeps. You also choose which speakers or headset he uses.
+**Choose how he sounds.** The spoken language is separate from the language on screen: an English screen with a German voice, for example. GP and the spotter can each have their own voice, with or without radio sound and radio beeps. You also choose which speakers or headset he uses. Engine too loud? The volume goes up to **200%**, or just say "speak louder".
 
 Does he not understand you? Say it in other words, and **he learns your words too**.
 
@@ -257,7 +274,7 @@ certutil -hashfile GP-Setup.exe SHA256
 The result should be:
 
 ```
-85333cb0b1926048f3275fc533469e6e6a8a935c54a3cc3c64b380f8ff68466c
+77079737c8e0f8759cef2a89dd643fdecb3ffa45a96ed6ed8e254984eb6d3ecf
 ```
 
 </details>
@@ -275,7 +292,7 @@ The result should be:
 <details>
 <summary>I hear nothing</summary>
 
-Check the speaker icon at the top of GP and your sound settings under Options › Sound.
+Check the speaker icon at the top of GP and your sound settings under Options › Sound. If the engine drowns him out, set the volume above 100%.
 </details>
 
 <details>

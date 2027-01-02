@@ -1,5 +1,29 @@
 # Changelog
 
+## Update V0.9.9 - Phone at the wheel? Allowed!
+
+2 January 2027
+
+### New features
+
+- Dashboards on your phone, tablet or second screen. Scan the QR code and you have a race dashboard next to your wheel, with nothing to install. You'll find it under Options, Dashboard.
+- Six ready-made dashboards: Driver, Race wheel, Rally, Calm, Engineer and Standings. Swipe from one to the next. Every screen remembers its own dashboard.
+- Build your own dashboard: choose from 37 blocks, put them where you want and make them bigger or smaller. You can save 20 of them.
+- The dashboard counts you down to your braking point and colours the whole screen when you have to brake. You pick the colours.
+- Standings on your dashboard: every car on track with position, gaps, sector times, last and best lap, and pit stops.
+- GP can now be a lot louder: the volume of GP, the spotter, the beeps and the brake tone goes up to 200%. Handy when your engine drowns him out. You can also just say: speak louder.
+- New look: every page now matches the style of the Live page.
+- Clearer settings: the choices that matter most are together on the first page, the rest is neatly grouped.
+- Corner names: you can now view and change them for every track where you have laps.
+- Your result picture stands out more, with gold, silver or bronze when you finish on the podium.
+- Ask GP to turn off the racing line and he really does it. And on a radio check he tells you honestly whether he is getting data from the game.
+
+### Fixes
+
+- GP sometimes got stuck in the old session when you changed sessions, especially in single player.
+- The warning about a faster class behind you came too early, or while there was still another car in between.
+- A few texts stayed Dutch in the other languages.
+
 ## Update V0.9.8 - Box, box, por favor!
 
 1 January 2027
