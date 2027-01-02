@@ -1,7 +1,7 @@
 <p align="center"><img src="docs/images/hero.png" alt="You drive. GP does the rest. Your own race engineer for Le Mans Ultimate."></p>
 
 <p align="center"><a href="https://github.com/Nickinatorz/gp-race-engineer/releases/latest/download/GP-Setup.exe"><img src="docs/images/download-en.png" alt="Download GP for Windows" width="400"></a><br>
-<sub>GP 0.9.9 beta · about 1 GB · 64-bit</sub></p>
+<sub>GP 0.9.10 beta · about 1 GB · 64-bit</sub></p>
 
 <p align="center"><a href="https://gpraceengineer.com"><b>Website: gpraceengineer.com</b></a> · <a href="https://discord.gg/cbfCE4XCHq"><b>Join our Discord</b></a> · <a href="README.nl.md">Nederlands</a> · <a href="#install">Install</a> · <a href="#he-coaches-you-through-every-corner">Coaching</a> · <a href="#he-sets-up-your-car">Setup</a> · <a href="#he-runs-your-pit-stop-and-your-strategy">Pit stops</a> · <a href="#your-own-race-dashboard">Dashboards</a> · <a href="#just-talk-to-him">Talk to GP</a> · <a href="https://www.paypal.com/donate/?hosted_button_id=BPNRKXN9J9W6U">Donate</a></p>
 
@@ -115,6 +115,7 @@ Do you feel something yourself? Just say it: **"the rear steps out in turn 4"**.
 - **Every setting of your car**, from wing and dampers to brake ducts: see it on one page with a short explanation, and change it in the garage on screen or by voice: "set my rear wing two clicks higher". You can undo every change.
 - **Your fastest setups:** GP remembers which setup you drove and can put it back.
 - Fixed setup? Then he only advises what you can change while driving, such as brake bias and traction control.
+- **Learn from each other's setups:** see which changes really made other drivers in your car faster, once at least three others tried the same. Sharing yours is off until you turn it on, and your name is never with it.
 
 <table>
 <tr>
@@ -178,6 +179,10 @@ Put your **phone, tablet or second screen** next to your wheel. Open Options ›
 
 Choose from 37 blocks, put them where you want and make them bigger or smaller. You can save up to 20 dashboards.
 
+### Let someone watch
+
+Under Options › Dashboard you can make a link for a friend or coach. They follow your dashboard from anywhere, about two seconds later, and cannot change anything. Only people with the link can watch, and a new link switches off the old one.
+
 ## Just talk to him
 
 Say **"GP"** or press a button on your wheel. He understands and speaks English, Dutch, German, French and Spanish, and remembers what you were talking about.
@@ -206,6 +211,12 @@ Does he not understand you? Say it in other words, and **he learns your words to
 <p align="center"><img src="docs/images/ghost.webp" alt="Moving 3D review: your car in blue and the ghost in orange, with brake, throttle and steering"></p>
 
 Your lap in 3D next to the fastest lap GP knows, your own best, or the theoretical fastest. You see when the ghost brakes, steers and goes back on the throttle. Look around, zoom in, or watch it in slow motion.
+
+![Your lap in 3D at Spa: your blue car behind the orange ghost, with the grandstand and the climb ahead](docs/images/spa-3d.jpg)
+
+On **14 tracks**, including Le Mans, Spa and Monza, you drive past the real grandstands, buildings, bridges and woods (map data © OpenStreetMap contributors).
+
+**Share it as a video:** you against your ghost, a whole lap or one corner, in landscape, portrait or square. Your PC makes the video itself.
 
 ### Know what to practise next
 
@@ -274,7 +285,7 @@ certutil -hashfile GP-Setup.exe SHA256
 The result should be:
 
 ```
-77079737c8e0f8759cef2a89dd643fdecb3ffa45a96ed6ed8e254984eb6d3ecf
+8417aa173ac44ae8383dedd3c01c664cb028fd472b67f9b30db13e6c2e938731
 ```
 
 </details>
@@ -285,6 +296,8 @@ The result should be:
 - GP asks its server every hour whether there is a new version.
 - **Sharing laps is on by default, without your name.** GP tells you so on screen first, and sends nothing in the first minute unless you click *Fine*. He shares your fastest laps (time, track, car, throttle, brake, steering and line) and the height of the track. For now, the fastest laps of opponents in your session are always shared, without a name. That is temporary, to fill the database quickly: more tracks then have a good reference, and new users benefit right away.
 - **Your name is only shown if you choose one**, for the leaderboard and the weekly challenge. With a name, your best time of the week is sent for the challenge too. You can go back to anonymous.
+- **Setup changes are only shared if you turn that on:** the track, car, class, part, direction and how much it helped. No name and no setup values. Turn it off and everything you shared is removed.
+- **Letting someone watch is off until you turn it on.** Your dashboard then goes through GP's server, only while someone is watching. It is not stored, and the names of other drivers are not sent.
 - **Do not want to share your own laps?** Click *Do not share my laps* in that message, or *Stop sharing my laps* later under Analysis › Leaderboard. Your laps and name are then removed from the server. After that nothing of your own is sent, only the fastest laps of opponents in your session, without a name. You still get laps of other GP drivers.
 
 ## Questions and problems
@@ -333,10 +346,7 @@ This is what we want to build. There are no dates yet, and the order can still c
 
 **First**
 
-- **Learn from each other's setups.** Only if you agree: setup changes that really helped are shared without your name, so GP knows what works for your car on that track.
-- **Long races with several drivers.** A stint plan with fuel and tyres per driver, and a handover at every driver change.
-- **Watch along as a coach.** A friend or teammate follows your live screen through a link.
-- **Your lap as a video.** You against your ghost in a short clip, ready to share.
+- **See your progress.** Your first laps next to your latest ones, corner by corner, with goals and achievements.
 
 **Later**
 

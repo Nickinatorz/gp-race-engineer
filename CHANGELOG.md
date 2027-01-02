@@ -1,5 +1,26 @@
 # Changelog
 
+## Update V0.9.10 - Look who's watching!
+
+2 January 2027
+
+### New features
+
+- Advice on every setup option. GP now knows what every part does and when to change it, from tyre pressure to brake cooling. Also new: complaints such as tyres too cold, brakes too hot and using too much fuel. Or just ask: what can I change against understeer?
+- Your lap in 3D on the real track. You'll recognise the grandstands, buildings, bridges and woods, with sky, sun and shadows. This works on 14 tracks, including Le Mans, Spa and Monza.
+- Your lap as a video. You against your ghost, a whole lap or a single corner, landscape, portrait or square. Ready to share. You'll find it on the Review page.
+- Let someone watch. A friend or coach follows your dashboard through a link, wherever they are. Nothing is sent until someone is actually watching. You'll find it under Options, Dashboard.
+- Learn from each other's setups. See which changes really made other drivers in your car faster. Results only show once at least three others have tried the same thing. Sharing has no name on it and is off until you turn it on.
+- Long races with your team. A plan for every stint with driver, fuel and tyres. GP counts down to the driver change and briefs the next driver. You'll find it on the new Team page.
+- Please note: the translations were made by AI. If something is wrong, please let me know.
+
+### Fixes
+
+- GP sometimes predicted a far worse finishing position than realistic, while nobody had to stop any more.
+- The explanation of the braking point was confusing. It now says clearly: too fast into the corner, then he lets you brake earlier on the next lap.
+- GP sometimes mispronounced short sentences with 1 metre or 1 click, mostly in German, French and Spanish.
+- The dashboard page is tidier, without empty space.
+
 ## Update V0.9.9 - Phone at the wheel? Allowed!
 
 2 January 2027

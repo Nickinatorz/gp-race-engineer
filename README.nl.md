@@ -1,7 +1,7 @@
 <p align="center"><img src="docs/images/hero.png" alt="Jij rijdt, GP doet de rest. Je eigen race-engineer voor Le Mans Ultimate."></p>
 
 <p align="center"><a href="https://github.com/Nickinatorz/gp-race-engineer/releases/latest/download/GP-Setup.exe"><img src="docs/images/download-nl.png" alt="Download GP voor Windows" width="400"></a><br>
-<sub>GP 0.9.9 beta · ongeveer 1 GB · 64-bit</sub></p>
+<sub>GP 0.9.10 beta · ongeveer 1 GB · 64-bit</sub></p>
 
 <p align="center"><a href="https://gpraceengineer.com/nl/"><b>Website: gpraceengineer.com</b></a> · <a href="https://discord.gg/cbfCE4XCHq"><b>Praat mee op Discord</b></a> · <a href="README.md">English</a> · <a href="#installeren">Installeren</a> · <a href="#hij-coacht-je-door-elke-bocht">Coaching</a> · <a href="#hij-stelt-je-auto-af">Setup</a> · <a href="#hij-regelt-je-pitstop-en-je-tactiek">Pitstops</a> · <a href="#je-eigen-racedashboard">Dashboards</a> · <a href="#praat-gewoon-met-hem">Praten met GP</a> · <a href="https://www.paypal.com/donate/?hosted_button_id=BPNRKXN9J9W6U">Doneren</a></p>
 
@@ -117,6 +117,7 @@ Voel je zelf iets? Zeg het gewoon: **"de achterkant breekt uit in bocht 4"**. Hi
 - **Alles wat je aan je auto kunt instellen**, van vleugel en dempers tot remkoeling: je ziet het op één pagina met een korte uitleg, en past het in de garage aan op het scherm of met je stem: "zet mijn achtervleugel twee clicks hoger". Elke wijziging kun je terugdraaien.
 - **Je snelste setups:** GP onthoudt met welke setup je reed en kan hem terugzetten.
 - Vaste setup? Dan adviseert hij alleen wat je tijdens het rijden kunt verstellen, zoals rembalans en tractiecontrole.
+- **Leren van elkaars setups:** zie welke wijzigingen andere rijders met jouw auto echt sneller maakten, zodra minstens drie anderen hetzelfde probeerden. Zelf delen staat uit tot jij het aanzet, en je naam gaat nooit mee.
 
 <table>
 <tr>
@@ -180,6 +181,10 @@ Zet je **telefoon, tablet of tweede scherm** naast je stuur. Open Opties › Das
 
 Kies uit 37 blokken, zet ze waar je wilt en maak ze groter of kleiner. Je kunt tot 20 dashboards bewaren.
 
+### Laat iemand meekijken
+
+Bij Opties › Dashboard maak je een link voor een vriend of coach. Die volgt je dashboard waar die ook is, ongeveer twee seconden later, en kan niets aanpassen. Alleen wie de link heeft kan kijken, en met een nieuwe link werkt de oude niet meer.
+
 ## Praat gewoon met hem
 
 Zeg **"GP"** of druk op een knop op je stuur. Hij antwoordt hardop en onthoudt waar jullie het over hadden.
@@ -208,6 +213,12 @@ Snapt hij je niet? Zeg het in andere woorden, en **hij leert jouw woorden ook**.
 <p align="center"><img src="docs/images/ghost.webp" alt="Bewegend 3D-beeld: jouw auto in blauw en de ghost in oranje, met rem, gas en stuur"></p>
 
 Je ronde in 3D naast de snelste ronde die GP kent, je eigen beste, of de theoretisch snelste. Je ziet wanneer de ghost remt, stuurt en weer op het gas gaat. Kijk rond, zoom in, of bekijk het vertraagd.
+
+![Je ronde in 3D op Spa: jouw blauwe auto achter de oranje ghost, met de tribune en de klim ervoor](docs/images/spa-3d.jpg)
+
+Op **14 banen**, waaronder Le Mans, Spa en Monza, rijd je langs de echte tribunes, gebouwen, bruggen en bossen (kaartgegevens © OpenStreetMap-bijdragers).
+
+**Deel het als filmpje:** jij tegen je ghost, een hele ronde of één bocht, liggend, staand of vierkant. Je pc maakt het filmpje zelf.
 
 ### Weet wat je nu moet oefenen
 
@@ -272,6 +283,8 @@ Tijdens het installeren heb je ongeveer 3 GB vrije ruimte nodig. Je hoeft verder
 - GP vraagt elk uur aan zijn server of er een nieuwe versie is.
 - **Rondes delen staat standaard aan, zonder je naam.** GP laat dat eerst op je scherm zien en stuurt de eerste minuut niets, tenzij je op *Prima* klikt. Hij deelt je snelste rondes (tijd, baan, auto, gas, rem, stuur en je lijn) en de hoogte van de baan. De snelste rondes van tegenstanders in je sessie gaan voorlopig altijd mee, zonder naam. Dat is tijdelijk, om de database snel te vullen: zo is er op meer banen een goed voorbeeld en heeft een nieuwe gebruiker er meteen iets aan.
 - **Je naam staat er alleen bij als je er een kiest**, voor de ranglijst en de weekuitdaging. Met een naam gaat ook je beste tijd van de week mee voor de uitdaging. Je kunt altijd terug naar anoniem.
+- **Setupwijzigingen deel je alleen als je dat zelf aanzet:** de baan, auto, klasse, het onderdeel, de richting en hoeveel het scheelde. Geen naam en geen waarden. Zet je het uit, dan verdwijnt alles wat je deelde.
+- **Iemand laten meekijken staat uit tot jij het aanzet.** Je dashboard gaat dan via de server van GP, alleen zolang er iemand kijkt. Het wordt niet bewaard en namen van andere rijders gaan niet mee.
 - **Wil je je eigen rondes niet delen?** Klik in die melding op *Mijn rondes niet delen*, of later op *Mijn rondes niet meer delen* bij Analyse › Ranglijst. Je rondes en naam gaan dan van de server. Daarna gaat er niets van jezelf meer naar de server, alleen nog de snelste rondes van tegenstanders in je sessie, zonder naam. Je krijgt nog steeds rondes van andere GP-rijders.
 
 ## Vragen en problemen
@@ -290,10 +303,7 @@ Dit willen we gaan bouwen. Er zijn nog geen datums, en de volgorde kan nog veran
 
 **Eerst**
 
-- **Leren van elkaars setups.** Alleen als jij dat goedvindt: aanpassingen die echt hielpen worden zonder je naam gedeeld, zodat GP weet wat werkt voor jouw auto op die baan.
-- **Lange races met meerdere rijders.** Een stintplan met brandstof en banden per rijder, en een overdracht bij elke rijderswissel.
-- **Meekijken als coach.** Een vriend of teamgenoot volgt je livescherm via een link.
-- **Je ronde als filmpje.** Jij tegen je ghost in een korte video, klaar om te delen.
+- **Je vooruitgang zien.** Je eerste rondes naast je nieuwste, bocht voor bocht, met doelen en achievements.
 
 **Later**
 
